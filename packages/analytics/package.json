@@ -15,7 +15,7 @@
     "typecheck": "tsrs --noEmit"
   },
   "dependencies": {
-    "posthog-js": "1.454.5",
+    "posthog-js": "1.454.8",
     "varlock": "catalog:"
   },
   "devDependencies": {
