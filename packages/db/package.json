@@ -24,7 +24,7 @@
   "dependencies": {
     "@repo/redis": "workspace:*",
     "drizzle-orm": "1.0.0-rc.5-ab785fc",
-    "postgres": "3.4.9",
+    "postgres": "3.4.10",
     "server-only": "catalog:",
     "ulid": "3.0.2",
     "varlock": "catalog:"
