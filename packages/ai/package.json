@@ -12,8 +12,8 @@
     "typecheck": "tsrs --noEmit"
   },
   "dependencies": {
-    "@ai-sdk/react": "4.0.190",
-    "ai": "7.0.185",
+    "@ai-sdk/react": "4.0.191",
+    "ai": "7.0.186",
     "react": "catalog:react",
     "react-dom": "catalog:react"
   },
