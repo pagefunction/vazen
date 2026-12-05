@@ -16,10 +16,10 @@
     "@repo/telemetry": "workspace:*",
     "react": "catalog:react",
     "react-dom": "catalog:react",
-    "react-email": "6.11.17"
+    "react-email": "6.11.18"
   },
   "devDependencies": {
-    "@react-email/ui": "6.11.17",
+    "@react-email/ui": "6.11.18",
     "@repo/tsconfig": "workspace:*",
     "@types/react": "catalog:react",
     "@types/react-dom": "catalog:react",
