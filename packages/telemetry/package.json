@@ -24,7 +24,7 @@
     "@orpc/evlog": "catalog:orpc",
     "@repo/utils": "workspace:*",
     "@sentry/nextjs": "catalog:",
-    "evlog": "2.37.2",
+    "evlog": "2.38.1",
     "varlock": "catalog:"
   },
   "devDependencies": {
