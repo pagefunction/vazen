@@ -12,12 +12,12 @@
     "typecheck": "effect-tsgo tsrs --noEmit"
   },
   "dependencies": {
-    "@alchemy.run/axiom": "2.0.0-beta.87",
-    "@alchemy.run/cloudflare": "2.0.0-beta.87",
-    "@alchemy.run/infisical": "2.0.0-beta.87",
-    "@alchemy.run/neon": "2.0.0-beta.87",
+    "@alchemy.run/axiom": "2.0.0-beta.88",
+    "@alchemy.run/cloudflare": "2.0.0-beta.88",
+    "@alchemy.run/infisical": "2.0.0-beta.88",
+    "@alchemy.run/neon": "2.0.0-beta.88",
     "@effect/platform-node": "catalog:effect",
-    "alchemy": "2.0.0-beta.87",
+    "alchemy": "2.0.0-beta.88",
     "effect": "catalog:effect"
   },
   "devDependencies": {
