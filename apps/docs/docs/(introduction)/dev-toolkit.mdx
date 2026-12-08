@@ -32,6 +32,12 @@ pnpm web:dev:tailscale
 pnpm web:dev:tailscale:service
 ```
 
+First run on a new machine needs operator access once, otherwise Tailscale rejects the share:
+
+```sh
+sudo tailscale set --operator=$USER
+```
+
 The tailnet host is read from `PORTLESS_TAILSCALE_URL`, so `next.config.ts` and better-auth allow it without edits.
 
 ## Env and secrets
