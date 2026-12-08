@@ -558,6 +558,9 @@ importers:
       '@repo/redis':
         specifier: workspace:*
         version: link:../redis
+      '@repo/utils':
+        specifier: workspace:*
+        version: link:../utils
       better-auth:
         specifier: 'catalog:'
         version: 1.7.29(@opentelemetry/api@1.10.0)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@cloudflare/workers-types@5.20261202.1)(@effect/sql-d1@4.2.0(effect@4.1.7))(@opentelemetry/api@1.10.0)(@upstash/redis@1.41.1)(effect@4.1.7)(postgres@3.4.10)(zod@4.6.7))(next@16.4.6(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.4)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.20)

@@ -2,6 +2,7 @@ import { drizzleAdapter } from "@better-auth/drizzle-adapter/relations-v2";
 import { db } from "@repo/db";
 import { createRecordId } from "@repo/db/ids";
 import * as schema from "@repo/db/schema";
+import { tailscaleHost } from "@repo/utils/portless";
 import { betterAuth } from "better-auth/minimal";
 import { admin, magicLink } from "better-auth/plugins";
 import "server-only";
@@ -9,6 +10,9 @@ import "server-only";
 import { ENV } from "#env";
 
 import { secondaryStorage } from "./secondary-storage";
+
+// What :: portless passes the shared tailnet host to auth.
+const sharedHost = tailscaleHost();
 
 export const auth = betterAuth({
   appName: "vazen",
@@ -22,6 +26,7 @@ export const auth = betterAuth({
       "*.vercel.app",
       // Production
       "web.vazen.dev",
+      ...(sharedHost === undefined ? [] : [sharedHost]),
     ],
   },
 
