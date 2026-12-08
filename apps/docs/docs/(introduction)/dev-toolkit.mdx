@@ -25,11 +25,11 @@ pnpm docs:dev
 
 ## Share over Tailscale
 
-`web:dev:tailscale` adds a [Tailscale](https://tailscale.com) HTTPS URL next to the local one, so another machine opens the site without copying ports. `web:dev:tailscale:service` publishes it as `https://<service>.<tailnet>` instead, which needs a tagged node and MagicDNS.
+`web:dev:tailscale` adds a [Tailscale](https://tailscale.com) HTTPS URL next to the local one, so another machine opens the site without copying ports. The tailnet host is read from `PORTLESS_TAILSCALE_URL`, so `next.config.ts` and better-auth allow it without edits.
 
 ```sh
 pnpm web:dev:tailscale
-pnpm web:dev:tailscale:service
+# -> https://<node>.<tailnet>.ts.net
 ```
 
 First run on a new machine needs operator access once, otherwise Tailscale rejects the share:
@@ -38,7 +38,24 @@ First run on a new machine needs operator access once, otherwise Tailscale rejec
 sudo tailscale set --operator=$USER
 ```
 
-The tailnet host is read from `PORTLESS_TAILSCALE_URL`, so `next.config.ts` and better-auth allow it without edits.
+### Tailscale Service
+
+`web:dev:tailscale:service` publishes a stable `https://vazen.<tailnet>.ts.net` instead of the node URL, so the address survives moving hosts. It needs setup in the admin console before the name resolves:
+
+| Step | Where |
+| --- | --- |
+| Define the Service `vazen` with endpoint `tcp:443` | Admin console → Services → Advertise → Define a Service |
+| Give the node a tagged identity, e.g. `sudo tailscale up --advertise-tags=tag:dev` | ACL `tagOwners`, then the node |
+| Run `pnpm web:dev:tailscale:service`, then approve the host | Services → `vazen` → Service hosts |
+| Grant members access: `{ "src": ["autogroup:member"], "dst": ["svc:vazen"], "ip": ["443"] }` | Access controls |
+
+The first run prints the approval link and leaves the host pending. Auto-approve it next time with `"autoApprovers": { "services": { "svc:vazen": ["tag:dev"] } }`. Clients on Tailscale 1.93 or older add `sudo tailscale set --accept-routes`.
+
+If a rerun reports `svc:vazen is already in use`, clear the leftover config and start again:
+
+```sh
+tailscale serve clear svc:vazen
+```
 
 ## Env and secrets
 

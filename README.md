@@ -52,7 +52,7 @@
 - Local hosts :: `https://local.web.vazen.id`, `https://local.docs.vazen.id`
 - `.id` over `.localhost` :: OAuth providers like Google reject `.localhost` redirect URLs
 - Dev scripts :: wired to portless in [`apps/web/package.json`](apps/web/package.json) and [`apps/docs/package.json`](apps/docs/package.json)
-- Tailscale :: `pnpm web:dev:tailscale` shares web on the tailnet, `pnpm web:dev:tailscale:service` as `https://<service>.<tailnet>`
+- Tailscale :: `pnpm web:dev:tailscale` shares web on the tailnet, `pnpm web:dev:tailscale:service` as `https://vazen.<tailnet>.ts.net` after a console setup (see dev toolkit)
 
 ### Environment variables
 
