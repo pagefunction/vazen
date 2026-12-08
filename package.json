@@ -24,6 +24,8 @@
     "build": "turbo build",
     "e2e": "turbo e2e",
     "web:dev": "turbo dev -F web...",
+    "web:dev:tailscale": "PORTLESS_TAILSCALE=1 pnpm web:dev",
+    "web:dev:tailscale:service": "PORTLESS_TAILSCALE_SERVICE=vazen pnpm web:dev",
     "web:build": "turbo build -F web...",
     "web:e2e:local": "pnpm --filter web e2e:local",
     "web:e2e": "turbo e2e -F @e2e/web",

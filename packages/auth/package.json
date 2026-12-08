@@ -19,6 +19,7 @@
     "@better-auth/drizzle-adapter": "1.7.29",
     "@repo/db": "workspace:*",
     "@repo/redis": "workspace:*",
+    "@repo/utils": "workspace:*",
     "varlock": "catalog:"
   },
   "devDependencies": {
