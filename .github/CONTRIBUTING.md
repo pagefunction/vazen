@@ -208,7 +208,6 @@ Source of truth: `.env.schema` files (repo root, each package, `apps/web`). Vali
 | Variable | Scope | Required locally | Description | Local default / notes |
 | --- | --- | --- | --- | --- |
 | `NODE_ENV` | Runtime | Set by tooling | `development` / `production` | Set automatically by Next.js |
-| `ANALYZE` | Build | No | Set to `true` to enable Next bundle analyzer | Empty in example |
 | `DATABASE_URL` | Server | **Yes** (web + db) | PostgreSQL connection string | `postgresql://postgres:postgres@localhost:5432/vazen_db` |
 | `UPSTASH_REDIS_REST_URL` | Server | **Yes** | Upstash REST URL (local SRH proxy in Docker) | `http://localhost:8079` |
 | `UPSTASH_REDIS_REST_TOKEN` | Server | **Yes** | Token for REST Redis | `vihct68wl22` (matches Compose `SRH_TOKEN`) |

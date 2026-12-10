@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "analyze": "next analyze",
     "build": "next build",
     "clean": "rimraf .next .turbo node_modules next-env.d.ts",
     "dev": "PORTLESS_TLD=id portless",
@@ -40,7 +41,6 @@
     "varlock": "catalog:"
   },
   "devDependencies": {
-    "@next/bundle-analyzer": "catalog:next",
     "@repo/tsconfig": "workspace:*",
     "@tailwindcss/postcss": "catalog:tailwind",
     "@tanstack/react-devtools": "0.10.15",

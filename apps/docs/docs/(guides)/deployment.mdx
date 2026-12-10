@@ -14,7 +14,7 @@ Web and docs ship to Vercel through GitHub Actions; `infra/` holds an Alchemy st
 
 ## What builds today
 
-- Web :: `pnpm web:build`, Next plus the Varlock env plugin plus the Sentry plugin, bundle analyzer when `ANALYZE=true`
+- Web :: `pnpm web:build`, Next plus the Varlock env plugin plus the Sentry plugin; analyze bundles with `pnpm --filter web analyze`
 - Docs :: `pnpm docs:build` through Blume
 - Both :: from the root through Turbo, exact pins plus the committed lockfile
 

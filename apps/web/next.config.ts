@@ -1,10 +1,7 @@
-import bundleAnalyzer from "@next/bundle-analyzer";
 import { withSentry } from "@repo/telemetry/sentry/with-sentry";
 import { tailscaleHost } from "@repo/utils/portless";
 import { varlockNextConfigPlugin } from "@varlock/nextjs-integration/plugin";
 import type { NextConfig } from "next";
-
-import { ENV } from "./env";
 
 const withVarlock = varlockNextConfigPlugin();
 
@@ -33,8 +30,4 @@ const nextConfig: NextConfig = {
   ],
 };
 
-const bundleAnalyzerPlugin = bundleAnalyzer({
-  enabled: ENV.ANALYZE,
-});
-
-export default withVarlock(withSentry(bundleAnalyzerPlugin(nextConfig)));
+export default withVarlock(withSentry(nextConfig));

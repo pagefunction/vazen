@@ -32,8 +32,7 @@ catalog:
   varlock: 1.25.0
 catalogs:
   next:
-    "@next/bundle-analyzer": 16.4.6
-    next: 16.4.6
+    next: 16.5.0
   orpc:
     "@orpc/client": 2.0.0-beta.55
     "@orpc/evlog": 2.0.0-beta.55
