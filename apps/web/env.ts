@@ -13,12 +13,6 @@ export type CoercedEnvSchema = {
   USE_INFISICAL?: boolean;
 
   /**
-   * **ANALYZE**  
-   * Enables @next/bundle-analyzer during `next build` (ANALYZE=true).  
-   */
-  ANALYZE?: boolean;
-
-  /**
    * **APP_ENV**  
    * Set per context (CI: staging / production).  
    */
@@ -156,7 +150,7 @@ export type CoercedEnvSchema = {
   STATSIG_SERVER_API_KEY: string;
 };
 
-type _CoercedEnvSchema_740b5549 = CoercedEnvSchema;
+type _CoercedEnvSchema_9783eba7 = CoercedEnvSchema;
 
 export type EnvSchemaAsStrings = {
   [Property in keyof CoercedEnvSchema]: NonNullable<
@@ -168,13 +162,12 @@ export type EnvSchemaAsStrings = {
       : string;
 };
 
-type _EnvSchemaAsStrings_740b5549 = EnvSchemaAsStrings;
+type _EnvSchemaAsStrings_9783eba7 = EnvSchemaAsStrings;
 
 export type PublicCoercedEnvSchema = Readonly<
   Pick<
     CoercedEnvSchema,
     | "USE_INFISICAL"
-    | "ANALYZE"
     | "APP_ENV"
     | "INFISICAL_ENV"
     | "NEXT_PUBLIC_POSTHOG_KEY"
