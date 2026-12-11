@@ -16,7 +16,7 @@
     "typecheck": "tsrs --noEmit"
   },
   "dependencies": {
-    "@better-auth/drizzle-adapter": "1.7.29",
+    "@better-auth/drizzle-adapter": "1.7.30",
     "@repo/db": "workspace:*",
     "@repo/redis": "workspace:*",
     "@repo/utils": "workspace:*",
