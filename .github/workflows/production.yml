@@ -48,15 +48,15 @@ jobs:
           env-slug: production
           identity-id: ${{ vars.INFISICAL_IDENTITY_ID }}
 
-      - name: Authenticate Vercel CLI
-        uses: vercel/authenticate-cli-action@1d60c0e74a487523ecfe0345df7d8045e187d70a # v1.0.0
-        with:
-          team: ${{ env.VERCEL_ORG_ID }}
-
       - name: Set up Turborepo Remote Cache
         uses: vercel/setup-turborepo-remote-cache-action@49d7b1b46ba4c9251e1977986bfe18336feabc8f # v1.1.0
         with:
           team: ${{ vars.TURBO_TEAM }}
+
+      - name: Authenticate Vercel CLI
+        uses: vercel/authenticate-cli-action@1d60c0e74a487523ecfe0345df7d8045e187d70a # v1.0.0
+        with:
+          team: ${{ env.VERCEL_ORG_ID }}
 
       - name: Configure Vercel project
         run: echo "VERCEL_PROJECT_ID=$VERCEL_WEB_PROJECT_ID" >> "$GITHUB_ENV"
@@ -104,15 +104,15 @@ jobs:
           env-slug: production
           identity-id: ${{ vars.INFISICAL_IDENTITY_ID }}
 
-      - name: Authenticate Vercel CLI
-        uses: vercel/authenticate-cli-action@1d60c0e74a487523ecfe0345df7d8045e187d70a # v1.0.0
-        with:
-          team: ${{ env.VERCEL_ORG_ID }}
-
       - name: Set up Turborepo Remote Cache
         uses: vercel/setup-turborepo-remote-cache-action@49d7b1b46ba4c9251e1977986bfe18336feabc8f # v1.1.0
         with:
           team: ${{ vars.TURBO_TEAM }}
+
+      - name: Authenticate Vercel CLI
+        uses: vercel/authenticate-cli-action@1d60c0e74a487523ecfe0345df7d8045e187d70a # v1.0.0
+        with:
+          team: ${{ env.VERCEL_ORG_ID }}
 
       - name: Configure Vercel project
         run: echo "VERCEL_PROJECT_ID=$VERCEL_DOCS_PROJECT_ID" >> "$GITHUB_ENV"
