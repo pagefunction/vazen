@@ -25,9 +25,14 @@ Source of truth: exact pins + `pnpm-lock.yaml`. No drift.
 - Add: `pnpm add --save-exact` (`.npmrc` sets `save-exact=true`).
 - Install: `pnpm install --frozen-lockfile` everywhere. Never bare `install`/`update`.
 - Upgrades: Renovate only. Lockfile committed.
-- Cooldown: 3d patch + dev-minor (automerge), 5d prod-minor (review), 7d catalog runtime, majors manual.
-- Batching: Monday batch, ~3 branches max.
-- Security: `vulnerabilityAlerts` bypass schedule, merge anytime with 1 review.
+- PRs: only security and patch open a PR automatically; minors and majors wait on the dependency dashboard.
+- Cooldown: 3d patch, 5d prod-minor, 7d catalog and runtime; approval does not skip the wait.
+- No schedule or batching; Renovate runs continuously and `prConcurrentLimit` caps open PRs.
+- Ungated lanes: weekly lockfile maintenance and digest bumps open PRs too.
+- Security: OSV alerts open a PR at any time, bypass cooldown and grouping, automerge after CI.
+- Dev minor: grouped, dashboard approval, manual merge.
+- Actions minor: dashboard approval, then automerge.
+- 0.x patch: own PR, manual merge; pre-1.0 patch can still break.
 - Builds: `allowBuilds` deny-by-default — do not extend without review.
 - Containers: exact tag + digest, no `:latest`/floating majors.
 
