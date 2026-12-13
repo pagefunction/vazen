@@ -1,0 +1,13 @@
+- [ ] **Clone-to-dev**: fresh clone runs `web` + `docs` with one command each (mise, docker, Infisical, portless)
+- [ ] **Env story**: Infisical per-env + `.env.schema` declarations + Varlock codegen validation, no real secrets in repo
+- [ ] **Auth end-to-end**: better-auth with social providers working in demo
+- [ ] **Data layer**: Drizzle schema, migrations, seeds per `packages/db/SCHEMA.md`
+- [ ] **API layer**: oRPC routers + TanStack Query wiring
+- [ ] **Email**: React Email templates + Resend delivery
+- [ ] **Observability**: Sentry + PostHog + Evlog with sampling and PII rules
+- [ ] **Security headers**: Nosecone defaults with a CSP that survives real deploys
+- [ ] **E2E**: Playwright happy path (`e2e/`)
+- [ ] **Docs completeness**: every package documented, every claim demo-backed
+- [ ] **SEO / AEO + machine surfaces**: per `growth/seo.md` and `tech/discoverability.md`
+- [ ] **CLI**: scaffold path stays green
+- [ ] **Infra**: first Alchemy provider + staging/prod split

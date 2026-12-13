@@ -1,0 +1,1 @@
+No monetization now. If one ships, it must survive disclosure, keep the starter and docs free, and track separately from adoption KPIs. Self-host stays documented; no lock-in. Actual revenue lands in dashboards, not here. Cost mapping lives in [Costs](../operations/costs.md).
