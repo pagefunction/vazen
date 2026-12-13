@@ -15,7 +15,7 @@ pre-commit:
       run: mise run lint -- --no-error-on-unmatched-pattern {staged_files}
     renovate:
       glob: "{renovate.json,.github/renovate.json}"
-      run: pnpm exec renovate-config-validator --strict {staged_files}
+      run: pnpm --package=renovate dlx --ignore-scripts renovate-config-validator --strict {staged_files}
       stage_fixed: true
     secret:
       run: pnpm exec varlock scan --staged
