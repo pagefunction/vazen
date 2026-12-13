@@ -1,7 +1,3 @@
----
-title: Interaction log
----
-
 | Field | Value |
 | --- | --- |
 | when | 21-10-2026 04:33 PM UTC |

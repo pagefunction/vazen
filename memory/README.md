@@ -1,7 +1,3 @@
----
-title: memory
----
-
 the canonical institutional memory of the company.
 
 this directory answers the questions that help humans and agents understand, build, operate, and grow the company.
@@ -16,4 +12,4 @@ this directory answers the questions that help humans and agents understand, bui
 - `operations/` → how do we run?
 - `agents/` → how do our agents work?
 
-> convention: `README.md` in each folder is housekeeping (what/why the folder exists). actual content goes in separate files (e.g. `customers/feedback.md`). links must be extension-less — write `[Discovery](../product/discovery)` not `[Discovery](../product/discovery.mdx)` (Blume routing).
+> convention: `README.md` in each folder is housekeeping (what/why the folder exists). actual content goes in separate files (e.g. `customers/feedback.md`). links point to `.md` files — write `[Discovery](./product/discovery.md)`.

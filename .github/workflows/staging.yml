@@ -40,7 +40,6 @@ jobs:
           sparse-checkout: |-
             /*
             !/memory/**
-            /memory/package.json
           sparse-checkout-cone-mode: false
           persist-credentials: false
 
@@ -96,7 +95,6 @@ jobs:
           sparse-checkout: |-
             /*
             !/memory/**
-            /memory/package.json
           sparse-checkout-cone-mode: false
           persist-credentials: false
 
