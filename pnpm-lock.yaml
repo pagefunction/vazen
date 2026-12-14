@@ -485,8 +485,8 @@ importers:
   packages/ai:
     dependencies:
       '@ai-sdk/react':
-        specifier: 4.0.199
-        version: 4.0.199(react@19.3.1)(zod@4.6.7)
+        specifier: 4.0.200
+        version: 4.0.200(react@19.3.1)(zod@4.6.7)
       ai:
         specifier: 7.1.4
         version: 7.1.4(zod@4.6.7)
@@ -640,12 +640,12 @@ importers:
         specifier: catalog:react
         version: 19.3.1(react@19.3.1)
       react-email:
-        specifier: 6.11.19
-        version: 6.11.19(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 6.11.20
+        version: 6.11.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     devDependencies:
       '@react-email/ui':
-        specifier: 6.11.19
-        version: 6.11.19(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+        specifier: 6.11.20
+        version: 6.11.20(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       '@repo/tsconfig':
         specifier: workspace:*
         version: link:../../tooling/tsconfig
@@ -890,8 +890,8 @@ packages:
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
-  '@ai-sdk/mcp@2.0.113':
-    resolution: {integrity: sha512-KrpJ8ZMZlyB8H+fsBgbVozmjr64bq4v7eMr4aQqAUWgIPwIfSgsoq0M/gjV/NFYF1Xq3/Do9+5b2Tlm+pT7wpg==}
+  '@ai-sdk/mcp@2.0.114':
+    resolution: {integrity: sha512-yDJW8ZNxxAaEcoxzlVskBLK0zReX+zVb99wA/hIJgnuPTHdNHFgnl/h7TUNsVIOTATmIUPyikswdwukO6l7uJw==}
     engines: {node: '>=22'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -906,8 +906,8 @@ packages:
     resolution: {integrity: sha512-NtOF+ZFG6L1LIADoPAWy3yKMJgUOMlnB26eF/Qo9G5rMT6QkorqjJ03jX+i0t0Qm8fpC6ZkL7cInn92r6cmngA==}
     engines: {node: '>=22'}
 
-  '@ai-sdk/react@4.0.199':
-    resolution: {integrity: sha512-p2wgtR8XDTN9rGYS6fwvd6On7ZuDYlQLgtSy6JwBOFRapMmWgT8ZhrU1Wn0fLLyE74DURhpCgz1iQYEIzSdm9g==}
+  '@ai-sdk/react@4.0.200':
+    resolution: {integrity: sha512-5WPpevg2xucQ9QWL+DJCzMURoRnFuKAzYSREcaBjj/yEhShuCTjlpNjJA46bvKHjxnIcTxVsanODezC0hBV3AA==}
     engines: {node: '>=22'}
     peerDependencies:
       react: ^18 || ~19.0.1 || ~19.1.2 || ^19.2.1
@@ -3535,8 +3535,8 @@ packages:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
       react-dom: ^18.0 || ^19.0 || ^19.0.0-rc
 
-  '@react-email/ui@6.11.19':
-    resolution: {integrity: sha512-aSioQsFTbduBUosd+uYu/KAgqnEI47pDGHU6Oj2p0o/QxjwcdIZFGQDk7V70TXA2O5Zue7YOdSRgEyxHYm0mQA==}
+  '@react-email/ui@6.11.20':
+    resolution: {integrity: sha512-m0ZLZe280De80cxDJ8WCvzZJ8PjMJ8iMtiXZ75XrR9cgg27pmpSWv3hkC+oXgMbvE3TXRNSteYRCu2TxPHIflA==}
 
   '@redis/bloom@6.4.0':
     resolution: {integrity: sha512-haBv1OKeJoKxoAxwKEHPDKdoZaLIuWAKNr4VFRF2C3Rjjn7Ese5fijEW6295rMBIyddZfuIOcvH1aZ/yKzy8vQ==}
@@ -7993,8 +7993,8 @@ packages:
     peerDependencies:
       react: ^19.3.1
 
-  react-email@6.11.19:
-    resolution: {integrity: sha512-0yvUV6xjVG2YKl7RqZQursjU/dCkefuS1BOIhIywIyJrKeRCKVyoa3NH1efIM1V3PQ9FKw3GfN3l23SOMfylYA==}
+  react-email@6.11.20:
+    resolution: {integrity: sha512-gt9yTBAl8eiygodJc0l3yjiSr9fNQq+fISwX5rLcJH5CwDUoVC9kN8Ow3aTt25fUZEgmEmaA+qBikoW4FhY++Q==}
     engines: {node: '>=20.19.0'}
     hasBin: true
     peerDependencies:
@@ -9014,7 +9014,7 @@ snapshots:
       '@vercel/oidc': 3.2.0
       zod: 4.6.7
 
-  '@ai-sdk/mcp@2.0.113(zod@4.6.7)':
+  '@ai-sdk/mcp@2.0.114(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 4.0.40
       '@ai-sdk/provider-utils': 5.0.91(zod@4.6.7)
@@ -9034,9 +9034,9 @@ snapshots:
     dependencies:
       json-schema: 0.4.0
 
-  '@ai-sdk/react@4.0.199(react@19.3.1)(zod@4.6.7)':
+  '@ai-sdk/react@4.0.200(react@19.3.1)(zod@4.6.7)':
     dependencies:
-      '@ai-sdk/mcp': 2.0.113(zod@4.6.7)
+      '@ai-sdk/mcp': 2.0.114(zod@4.6.7)
       '@ai-sdk/provider': 4.0.40
       '@ai-sdk/provider-utils': 5.0.91(zod@4.6.7)
       ai: 7.1.4(zod@4.6.7)
@@ -11235,7 +11235,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@react-email/ui@6.11.19(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)':
+  '@react-email/ui@6.11.20(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)':
     dependencies:
       esbuild: 0.28.2
       jiti: 2.6.1
@@ -15588,7 +15588,7 @@ snapshots:
       react: 19.3.1
       scheduler: 0.28.0
 
-  react-email@6.11.19(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-email@6.11.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@babel/parser': 7.29.2
       '@babel/traverse': 7.29.0
