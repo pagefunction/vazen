@@ -1,4 +1,4 @@
-- **Monorepo**: Turborepo + pnpm workspaces + mise (node)
+- **Monorepo**: Turborepo + pnpm workspaces + mise (node, pnpm)
 - **Typecheck**: `tsrs --noEmit` by default; packages that use Effect run `effect-tsgo tsrs --noEmit` for Effect-specific diagnostics. Lint runs through `mise run lint` (`effect-tsgo --tsrs-lint oxlint`) for Effect Oxlint rules.
 - **Web**: Next.js 16 (app router, `typedRoutes`, `cacheComponents`, `reactCompiler`) + React 19
 - **Docs**: Blume (`apps/docs`)
