@@ -201,6 +201,9 @@ catalogs:
     better-auth:
       specifier: 1.7.30
       version: 1.7.30
+    evlog:
+      specifier: 2.40.1
+      version: 2.40.1
     server-only:
       specifier: 0.0.1
       version: 0.0.1
@@ -351,6 +354,9 @@ importers:
       '@orpc/client':
         specifier: catalog:orpc
         version: 2.0.0-beta.55
+      '@orpc/evlog':
+        specifier: catalog:orpc
+        version: 2.0.0-beta.55(crossws@0.3.5)(evlog@2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.5(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.1(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))
       '@orpc/server':
         specifier: catalog:orpc
         version: 2.0.0-beta.55(crossws@0.3.5)
@@ -399,6 +405,9 @@ importers:
       better-auth:
         specifier: 'catalog:'
         version: 1.7.30(@opentelemetry/api@1.10.0)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@cloudflare/workers-types@5.20261216.1)(@effect/sql-d1@4.2.1(effect@4.2.1))(@opentelemetry/api@1.10.0)(@upstash/redis@1.41.1)(effect@4.2.1)(postgres@3.4.11)(zod@4.6.7))(next@16.5.1(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)
+      evlog:
+        specifier: 'catalog:'
+        version: 2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.5(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.1(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       next:
         specifier: catalog:next
         version: 16.5.1(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
@@ -640,9 +649,9 @@ importers:
       '@opencoredev/email-sdk':
         specifier: 3.1.0
         version: 3.1.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(ai@7.1.5(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@repo/telemetry':
-        specifier: workspace:*
-        version: link:../telemetry
+      evlog:
+        specifier: 'catalog:'
+        version: 2.40.1(ai@7.1.5(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.0(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       react:
         specifier: catalog:react
         version: 19.3.1
@@ -724,6 +733,9 @@ importers:
 
   packages/rpc:
     dependencies:
+      '@orpc/evlog':
+        specifier: catalog:orpc
+        version: 2.0.0-beta.55(crossws@0.3.5)(evlog@2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.5(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.1(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))
       '@orpc/server':
         specifier: catalog:orpc
         version: 2.0.0-beta.55(crossws@0.3.5)
@@ -733,12 +745,6 @@ importers:
       '@repo/db':
         specifier: workspace:*
         version: link:../db
-      '@repo/telemetry':
-        specifier: workspace:*
-        version: link:../telemetry
-      server-only:
-        specifier: 'catalog:'
-        version: 0.0.1
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -796,18 +802,12 @@ importers:
 
   packages/telemetry:
     dependencies:
-      '@orpc/evlog':
-        specifier: catalog:orpc
-        version: 2.0.0-beta.55(crossws@0.3.5)(evlog@2.40.1(ai@7.1.5(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.1(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))
       '@repo/utils':
         specifier: workspace:*
         version: link:../utils
       '@sentry/nextjs':
         specifier: 'catalog:'
         version: 11.20.0(@cloudflare/workers-types@5.20261216.1)(next@16.5.1(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
-      evlog:
-        specifier: 2.40.1
-        version: 2.40.1(ai@7.1.5(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.1(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       varlock:
         specifier: 'catalog:'
         version: 1.25.0
@@ -10589,13 +10589,13 @@ snapshots:
       '@orpc/shared': 2.0.0-beta.55
       '@standard-schema/spec': 1.1.0
 
-  '@orpc/evlog@2.0.0-beta.55(crossws@0.3.5)(evlog@2.40.1(ai@7.1.5(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.1(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))':
+  '@orpc/evlog@2.0.0-beta.55(crossws@0.3.5)(evlog@2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.5(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.1(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))':
     dependencies:
       '@orpc/client': 2.0.0-beta.55
       '@orpc/server': 2.0.0-beta.55(crossws@0.3.5)
       '@orpc/shared': 2.0.0-beta.55
       '@standard-server/core': 0.16.0
-      evlog: 2.40.1(ai@7.1.5(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.1(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
+      evlog: 2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.5(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.1(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
     transitivePeerDependencies:
       - crossws
       - fastify
@@ -13416,14 +13416,27 @@ snapshots:
     dependencies:
       eventsource-parser: 3.1.1
 
-  evlog@2.40.1(ai@7.1.5(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.1(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)):
+  evlog@2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.5(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.1(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)):
     optionalDependencies:
+      '@orpc/server': 2.0.0-beta.55(crossws@0.3.5)
       ai: 7.1.5(zod@4.6.7)
       effect: 4.2.1
       express: 5.3.0
       h3: 1.15.11
       hono: 4.13.27
       next: 16.5.1(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+      ofetch: 1.5.1
+      react: 19.3.1
+      vite: 8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+
+  evlog@2.40.1(ai@7.1.5(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.0(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)):
+    optionalDependencies:
+      ai: 7.1.5(zod@4.6.7)
+      effect: 4.2.1
+      express: 5.3.0
+      h3: 1.15.11
+      hono: 4.13.27
+      next: 16.5.0(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       ofetch: 1.5.1
       react: 19.3.1
       vite: 8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)

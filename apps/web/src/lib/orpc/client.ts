@@ -7,12 +7,18 @@ declare global {
 }
 
 const link = new RPCLink({
-  // `origin` is omitted so the browser's current origin is used.
+  origin: () => {
+    if (typeof window === "undefined") {
+      throw new TypeError("This link is not allowed on the server side.");
+    }
+
+    return window.location.origin;
+  },
   url: "/api/rpc",
 });
 
 /**
- * Fallback to client-side client if server-side client is not available.
+ * Fall back to a browser client when no SSR client is registered.
  */
 export const client: AppRouterClient =
   globalThis.$client ?? createORPCClient(link);

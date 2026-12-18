@@ -1,11 +1,19 @@
+import { getEvlogLogger } from "@orpc/evlog";
 import type { RouterClient } from "@orpc/server";
-import { getLogger } from "@repo/telemetry/evlog/orpc";
 
 import { protectedProcedure, publicProcedure } from "../orpc";
 
 export const appRouter = {
   health: publicProcedure.handler(({ context }) => {
-    getLogger(context)?.set({ route: "health" });
+    const logger = getEvlogLogger(context);
+
+    logger?.set({
+      event: "orpc.health.test",
+      route: "health",
+      source: "orpc",
+      test: true,
+    });
+
     return { ok: true };
   }),
   privateData: protectedProcedure.handler(({ context }) => ({

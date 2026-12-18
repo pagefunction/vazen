@@ -135,6 +135,15 @@ export type CoercedEnvSchema = {
   SENTRY_AUTH_TOKEN?: string;
 
   /**
+   * **AXIOM_API_KEY** 🔐 _sensitive_  
+   * Axiom drain — only used in production, not needed in dev.  
+   */
+  AXIOM_API_KEY?: string;
+
+  /** **AXIOM_DATASET** */
+  AXIOM_DATASET?: string;
+
+  /**
    * **FLAGS_SECRET** 🔐 _sensitive_  
    * Feature Flags  
    *
@@ -150,7 +159,7 @@ export type CoercedEnvSchema = {
   STATSIG_SERVER_API_KEY: string;
 };
 
-type _CoercedEnvSchema_9783eba7 = CoercedEnvSchema;
+type _CoercedEnvSchema_fc213388 = CoercedEnvSchema;
 
 export type EnvSchemaAsStrings = {
   [Property in keyof CoercedEnvSchema]: NonNullable<
@@ -162,7 +171,7 @@ export type EnvSchemaAsStrings = {
       : string;
 };
 
-type _EnvSchemaAsStrings_9783eba7 = EnvSchemaAsStrings;
+type _EnvSchemaAsStrings_fc213388 = EnvSchemaAsStrings;
 
 export type PublicCoercedEnvSchema = Readonly<
   Pick<
@@ -176,6 +185,7 @@ export type PublicCoercedEnvSchema = Readonly<
     | "SENTRY_ORG"
     | "SENTRY_PROJECT"
     | "NEXT_PUBLIC_SENTRY_DSN"
+    | "AXIOM_DATASET"
   >
 >;
 
