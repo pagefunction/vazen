@@ -1,21 +1,28 @@
-import * as Sentry from "@sentry/nextjs";
+import { defineNodeInstrumentation } from "evlog/next/instrumentation";
 
-export async function register() {
-  // Conditionally import if facing runtime compatibility issues
-  if (process.env.NEXT_RUNTIME === "nodejs") {
-    await import("@/lib/orpc/server");
+export const { register, onRequestError } = defineNodeInstrumentation(
+  async () => {
+    const [evlog, { initSentry }, Sentry] = await Promise.all([
+      import("@/lib/evlog"),
+      import("@repo/telemetry/sentry/server"),
+      import("@sentry/nextjs"),
+    ]);
 
-    const { configApiLogger } = await import("@repo/rpc/bootstrap/logger");
-    configApiLogger();
+    return {
+      async register() {
+        await evlog.register();
+        console.info("[instrumentation] evlog registered");
 
-    const { initSentry } = await import("@repo/telemetry/sentry/server");
-    initSentry();
+        await import("@/lib/orpc/server");
+
+        initSentry();
+        console.info("[instrumentation] sentry registered");
+      },
+
+      async onRequestError(error, request, context) {
+        Sentry.captureRequestError(error, request, context);
+        await evlog.onRequestError(error, request, context);
+      },
+    };
   }
-
-  if (process.env.NEXT_RUNTIME === "edge") {
-    const { initSentry } = await import("@repo/telemetry/sentry/edge");
-    initSentry();
-  }
-}
-
-export const onRequestError = Sentry.captureRequestError;
+);

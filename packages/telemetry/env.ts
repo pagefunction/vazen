@@ -7,41 +7,50 @@ import { ENV as _ENV } from "varlock/env";
 
 export type CoercedEnvSchema = {
   /**
-   * **SENTRY_ORG**
-   * Sentry
+   * **SENTRY_ORG**  
+   * Sentry  
    *
-   * 📚 {@link https://docs.sentry.io/platforms/javascript/guides/nextjs/ | Sentry Next.js}
+   * 📚 {@link https://docs.sentry.io/platforms/javascript/guides/nextjs/ | Sentry Next.js}  
    */
   SENTRY_ORG: string;
 
   /**
-   * **SENTRY_PROJECT**
+   * **SENTRY_PROJECT**  
    *
-   * 📚 {@link https://docs.sentry.io/platforms/javascript/guides/nextjs/ | Sentry Next.js}
+   * 📚 {@link https://docs.sentry.io/platforms/javascript/guides/nextjs/ | Sentry Next.js}  
    */
   SENTRY_PROJECT: string;
 
   /**
-   * **NEXT_PUBLIC_SENTRY_DSN**
+   * **NEXT_PUBLIC_SENTRY_DSN**  
    *
-   * 📚 {@link https://docs.sentry.io/concepts/key-terms/dsn-explainer/ | Sentry DSN}
+   * 📚 {@link https://docs.sentry.io/concepts/key-terms/dsn-explainer/ | Sentry DSN}  
    */
   NEXT_PUBLIC_SENTRY_DSN: string;
 
   /**
-   * **SENTRY_AUTH_TOKEN** 🔐 _sensitive_
-   * Auth token for sourcemap uploads during build (withSentryConfig reads it implicitly).
+   * **SENTRY_AUTH_TOKEN** 🔐 _sensitive_  
+   * Auth token for sourcemap uploads during build (withSentryConfig reads it implicitly).  
    */
   SENTRY_AUTH_TOKEN?: string;
 
   /**
-   * **APP_ENV**
-   * Set per context (CI: staging / production).
+   * **AXIOM_API_KEY** 🔐 _sensitive_  
+   * Axiom drain — only used in production, not needed in dev.  
+   */
+  AXIOM_API_KEY?: string;
+
+  /** **AXIOM_DATASET** */
+  AXIOM_DATASET?: string;
+
+  /**
+   * **APP_ENV**  
+   * Set per context (CI: staging / production).  
    */
   APP_ENV?: "development" | "staging" | "test" | "production";
 };
 
-type _CoercedEnvSchema_60d7fc7e = CoercedEnvSchema;
+type _CoercedEnvSchema_51a3670c = CoercedEnvSchema;
 
 export type EnvSchemaAsStrings = {
   [Property in keyof CoercedEnvSchema]: NonNullable<
@@ -53,12 +62,16 @@ export type EnvSchemaAsStrings = {
       : string;
 };
 
-type _EnvSchemaAsStrings_60d7fc7e = EnvSchemaAsStrings;
+type _EnvSchemaAsStrings_51a3670c = EnvSchemaAsStrings;
 
 export type PublicCoercedEnvSchema = Readonly<
   Pick<
     CoercedEnvSchema,
-    "SENTRY_ORG" | "SENTRY_PROJECT" | "NEXT_PUBLIC_SENTRY_DSN" | "APP_ENV"
+    | "SENTRY_ORG"
+    | "SENTRY_PROJECT"
+    | "NEXT_PUBLIC_SENTRY_DSN"
+    | "AXIOM_DATASET"
+    | "APP_ENV"
   >
 >;
 

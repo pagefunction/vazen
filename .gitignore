@@ -163,3 +163,6 @@ storybook-static/
 # AI
 .claude
 .context
+
+# Evlog local file drain
+.evlog/

@@ -10,10 +10,7 @@
     "./sentry/with-sentry": "./src/sentry/with-sentry.ts",
     "./sentry/client": "./src/sentry/client.ts",
     "./sentry/edge": "./src/sentry/edge.config.ts",
-    "./sentry/server": "./src/sentry/server.config.ts",
-    "./evlog": "./src/evlog/index.ts",
-    "./evlog/next": "./src/evlog/next.ts",
-    "./evlog/orpc": "./src/evlog/orpc.ts"
+    "./sentry/server": "./src/sentry/server.config.ts"
   },
   "scripts": {
     "clean": "rimraf node_modules .turbo",
@@ -21,10 +18,8 @@
     "typecheck": "tsrs --noEmit"
   },
   "dependencies": {
-    "@orpc/evlog": "catalog:orpc",
     "@repo/utils": "workspace:*",
     "@sentry/nextjs": "catalog:",
-    "evlog": "2.40.1",
     "varlock": "catalog:"
   },
   "devDependencies": {

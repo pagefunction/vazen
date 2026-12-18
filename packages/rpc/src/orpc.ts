@@ -3,10 +3,6 @@ import { auth } from "@repo/auth/server";
 
 import type { Context } from "./context";
 
-// Request logging is handled natively by EvlogHandlerPlugin on the RPCHandler
-// (it tags rpc.method on the wide event); no procedure middleware needed.
-// Logger init (configApiLogger) runs explicitly in the app's instrumentation
-// hook, not as an import side effect here.
 export const base = os.$context<Context>();
 export const publicProcedure = base;
 

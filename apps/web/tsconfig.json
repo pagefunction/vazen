@@ -8,7 +8,9 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "@/env": ["./env.ts"],
+      "@/evlog.config": ["./evlog.config.ts"]
     }
   },
   "include": [

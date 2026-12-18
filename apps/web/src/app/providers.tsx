@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import { NuqsAdapter } from "nuqs/adapters/next/app";
 import { useState } from "react";
 
+import { LogProvider } from "@/lib/evlog/provider";
 import { createQueryClient } from "@/lib/query/client";
 
 // Why :: ssr:false plus the dev gate — outside development the chunk is never fetched.
@@ -22,7 +23,9 @@ export function Providers(props: { children: React.ReactNode }) {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <NuqsAdapter>{props.children}</NuqsAdapter>
+      <NuqsAdapter>
+        <LogProvider>{props.children}</LogProvider>
+      </NuqsAdapter>
       {process.env.NODE_ENV === "development" ? <Devtools /> : null}
     </QueryClientProvider>
   );

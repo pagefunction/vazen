@@ -17,9 +17,9 @@
     "typecheck": "tsrs --noEmit"
   },
   "dependencies": {
+    "@orpc/evlog": "catalog:orpc",
     "@repo/auth": "workspace:*",
-    "@repo/db": "workspace:*",
-    "@repo/telemetry": "workspace:*"
+    "@repo/db": "workspace:*"
   },
   "devDependencies": {
     "@repo/tsconfig": "workspace:*",
@@ -28,7 +28,6 @@
   },
   "peerDependencies": {
     "@orpc/server": "catalog:orpc",
-    "server-only": "catalog:",
     "zod": "4.6.7"
   }
 }

@@ -1,5 +1,5 @@
 import type { EmailMessage } from "@opencoredev/email-sdk";
-import { log } from "@repo/telemetry/evlog";
+import { log } from "evlog";
 
 type MockableEmailOptions = EmailMessage & {
   _mockContext?: {
