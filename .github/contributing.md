@@ -2,7 +2,7 @@
 
 Thank you for helping improve [Vazen](https://vazen.dev). This guide walks through local setup, environment configuration, day-to-day commands, and how we expect pull requests to look.
 
-Please read our [Code of Conduct](./CODE_OF_CONDUCT.md) before participating. Security issues should follow [SECURITY.md](./SECURITY.md), not public issues with exploit details.
+Please read our [Code of Conduct](./code_of_conduct.md) before participating. Security issues should follow [security.md](./security.md), not public issues with exploit details.
 
 ## Table of contents
 
@@ -143,7 +143,7 @@ From the repo root:
 | `pnpm web:dev`  | Web app only                                      |
 | `pnpm docs:dev` | Docs app only                                     |
 
-Local URLs (see [README](../README.md)):
+Local URLs (see [README](../readme.md)):
 
 - Web: `https://local.web.vazen.id`
 - Docs: `https://local.docs.vazen.id`
@@ -197,7 +197,7 @@ Open pull requests against **`main`** — the trunk. There is no `develop` or re
 - [ ] New env vars are declared in the owning package's `.env.schema`, `pnpm env:codegen` is run, and the generated `env.ts` is committed (codegen embeds locally-resolved values into JSDoc — run it with placeholder local values, never real secrets, before committing)
 - [ ] No secrets committed (`.env.local`, API keys, tokens)
 - [ ] PR description explains **why** and how to test
-- [ ] You have read the [Code of Conduct](./CODE_OF_CONDUCT.md)
+- [ ] You have read the [Code of Conduct](./code_of_conduct.md)
 
 ---
 

@@ -2,4 +2,4 @@ Contact: https://github.com/pagefunction/vazen/security/advisories/new
 Expires: 2027-12-16T00:00:00.000Z
 Preferred-Languages: en
 Canonical: https://web.vazen.dev/.well-known/security.txt
-Policy: https://github.com/pagefunction/vazen/blob/main/.github/SECURITY.md
+Policy: https://github.com/pagefunction/vazen/blob/main/.github/security.md

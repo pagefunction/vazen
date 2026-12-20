@@ -5,4 +5,4 @@ contact_links:
     about: Ask questions or brainstorm before opening an issue
   - name: Security vulnerability
     url: https://github.com/pagefunction/vazen/security/advisories/new
-    about: Report privately per SECURITY.md — do not file public issues with exploit details
+    about: Report privately per security.md — do not file public issues with exploit details

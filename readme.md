@@ -81,4 +81,4 @@
 
 ### License
 
-- MIT License :: See the [LICENSE](LICENSE) file for details.
+- MIT License :: See the [license](license) file for details.
