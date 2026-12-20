@@ -222,8 +222,8 @@ catalogs:
       version: 4.2.1
   next:
     next:
-      specifier: 16.5.2
-      version: 16.5.2
+      specifier: 16.5.3
+      version: 16.5.3
   orpc:
     '@orpc/client':
       specifier: 2.0.0-beta.55
@@ -315,8 +315,8 @@ importers:
         specifier: 7.1.0-rc.5
         version: 7.1.0-rc.5
       turbo:
-        specifier: 2.11.16
-        version: 2.11.16
+        specifier: 2.11.17
+        version: 2.11.17
       typescript:
         specifier: 'catalog:'
         version: 7.1.0-dev.20261202.1
@@ -331,7 +331,7 @@ importers:
     dependencies:
       blume:
         specifier: 2.3.0
-        version: 2.3.0(@aws-sdk/credential-provider-web-identity@3.973.1)(@shikijs/themes@4.6.1)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(babel-plugin-react-compiler@1.0.0)(csstype@3.2.4)(esbuild@0.28.2)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(preact@10.29.8)(prettier@3.10.3)(rollup@4.71.1)(vite@8.4.4(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(ws@8.23.3)(yaml@2.9.1)
+        version: 2.3.0(@aws-sdk/credential-provider-web-identity@3.973.1)(@shikijs/themes@4.6.1)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(babel-plugin-react-compiler@1.0.0)(csstype@3.2.4)(esbuild@0.28.2)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(preact@10.29.8)(prettier@3.10.3)(rollup@4.71.1)(vite@8.4.4(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(ws@8.23.3)(yaml@2.9.1)
       react:
         specifier: catalog:react
         version: 19.3.1
@@ -356,7 +356,7 @@ importers:
         version: 2.0.0-beta.55
       '@orpc/evlog':
         specifier: catalog:orpc
-        version: 2.0.0-beta.55(crossws@0.3.5)(evlog@2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.9(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))
+        version: 2.0.0-beta.55(crossws@0.3.5)(evlog@2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.10(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))
       '@orpc/server':
         specifier: catalog:orpc
         version: 2.0.0-beta.55(crossws@0.3.5)
@@ -389,7 +389,7 @@ importers:
         version: link:../../packages/utils
       '@sentry/nextjs':
         specifier: 'catalog:'
-        version: 11.20.0(@cloudflare/workers-types@5.20261216.1)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
+        version: 11.20.0(@cloudflare/workers-types@5.20261216.1)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       '@tanstack/react-query':
         specifier: catalog:tanstack
         version: 5.108.7(@types/react@19.3.4)(react@19.3.1)
@@ -398,22 +398,22 @@ importers:
         version: 2.1.3(varlock@1.25.0)
       '@varlock/nextjs-integration':
         specifier: 'catalog:'
-        version: 2.0.1(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(varlock@1.25.0)
+        version: 2.0.1(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(varlock@1.25.0)
       '@zanreal/nemo':
         specifier: 3.0.2
-        version: 3.0.2(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))
+        version: 3.0.2(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))
       better-auth:
         specifier: 'catalog:'
-        version: 1.7.30(@opentelemetry/api@1.10.0)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@cloudflare/workers-types@5.20261216.1)(@effect/sql-d1@4.2.1(effect@4.2.1))(@opentelemetry/api@1.10.0)(@upstash/redis@1.41.1)(effect@4.2.1)(postgres@3.4.11)(zod@4.6.7))(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)
+        version: 1.7.30(@opentelemetry/api@1.10.0)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@cloudflare/workers-types@5.20261216.1)(@effect/sql-d1@4.2.1(effect@4.2.1))(@opentelemetry/api@1.10.0)(@upstash/redis@1.41.1)(effect@4.2.1)(postgres@3.4.11)(zod@4.6.7))(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)
       evlog:
         specifier: 'catalog:'
-        version: 2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.9(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
+        version: 2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.10(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       next:
         specifier: catalog:next
-        version: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+        version: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       nuqs:
         specifier: 2.10.3
-        version: 2.10.3(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)
+        version: 2.10.3(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)
       react:
         specifier: catalog:react
         version: 19.3.1
@@ -504,11 +504,11 @@ importers:
   packages/ai:
     dependencies:
       '@ai-sdk/react':
-        specifier: 4.0.205
-        version: 4.0.205(react@19.3.1)(zod@4.6.7)
+        specifier: 4.0.206
+        version: 4.0.206(react@19.3.1)(zod@4.6.7)
       ai:
-        specifier: 7.1.9
-        version: 7.1.9(zod@4.6.7)
+        specifier: 7.1.10
+        version: 7.1.10(zod@4.6.7)
       react:
         specifier: catalog:react
         version: 19.3.1
@@ -564,10 +564,10 @@ importers:
         version: link:../utils
       better-auth:
         specifier: 'catalog:'
-        version: 1.7.30(@opentelemetry/api@1.10.0)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@cloudflare/workers-types@5.20261216.1)(@effect/sql-d1@4.2.1(effect@4.2.1))(@opentelemetry/api@1.10.0)(@upstash/redis@1.41.1)(effect@4.2.1)(postgres@3.4.11)(zod@4.6.7))(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)
+        version: 1.7.30(@opentelemetry/api@1.10.0)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@cloudflare/workers-types@5.20261216.1)(@effect/sql-d1@4.2.1(effect@4.2.1))(@opentelemetry/api@1.10.0)(@upstash/redis@1.41.1)(effect@4.2.1)(postgres@3.4.11)(zod@4.6.7))(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)
       next:
         specifier: catalog:next
-        version: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+        version: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       server-only:
         specifier: 'catalog:'
         version: 0.0.1
@@ -608,7 +608,7 @@ importers:
         version: 19.3.0(@types/react@19.3.4)
       next:
         specifier: catalog:next
-        version: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+        version: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
 
   packages/db:
     dependencies:
@@ -648,10 +648,10 @@ importers:
     dependencies:
       '@opencoredev/email-sdk':
         specifier: 3.1.0
-        version: 3.1.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(ai@7.1.9(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 3.1.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(ai@7.1.10(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       evlog:
         specifier: 'catalog:'
-        version: 2.40.1(ai@7.1.9(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.0(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
+        version: 2.40.1(ai@7.1.10(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.0(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       react:
         specifier: catalog:react
         version: 19.3.1
@@ -682,7 +682,7 @@ importers:
     dependencies:
       '@flags-sdk/statsig':
         specifier: 0.3.1
-        version: 0.3.1(@aws-sdk/credential-provider-web-identity@3.973.1)(@opentelemetry/api@1.10.0)(@vercel/edge-config@1.5.1(@opentelemetry/api@1.10.0)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)))(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))
+        version: 0.3.1(@aws-sdk/credential-provider-web-identity@3.973.1)(@opentelemetry/api@1.10.0)(@vercel/edge-config@1.5.1(@opentelemetry/api@1.10.0)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)))(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))
       '@repo/auth':
         specifier: workspace:*
         version: link:../auth
@@ -691,13 +691,13 @@ importers:
         version: link:../utils
       flags:
         specifier: 4.6.1
-        version: 4.6.1(@opentelemetry/api@1.10.0)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 4.6.1(@opentelemetry/api@1.10.0)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       nanoid:
         specifier: 5.1.16
         version: 5.1.16
       next:
         specifier: catalog:next
-        version: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+        version: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       varlock:
         specifier: 'catalog:'
         version: 1.25.0
@@ -735,7 +735,7 @@ importers:
     dependencies:
       '@orpc/evlog':
         specifier: catalog:orpc
-        version: 2.0.0-beta.55(crossws@0.3.5)(evlog@2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.9(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))
+        version: 2.0.0-beta.55(crossws@0.3.5)(evlog@2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.10(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))
       '@orpc/server':
         specifier: catalog:orpc
         version: 2.0.0-beta.55(crossws@0.3.5)
@@ -763,7 +763,7 @@ importers:
     dependencies:
       '@nosecone/next':
         specifier: 1.17.0
-        version: 1.17.0(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))
+        version: 1.17.0(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))
       varlock:
         specifier: 'catalog:'
         version: 1.25.0
@@ -788,7 +788,7 @@ importers:
         version: 3.1189.0
       files-sdk:
         specifier: 3.2.2
-        version: 3.2.2(@aws-sdk/client-s3@3.1189.0)(@aws-sdk/s3-presigned-post@3.1189.0)(@aws-sdk/s3-request-presigner@3.1189.0)(@opentelemetry/api@1.10.0)(ai@7.1.9(zod@4.6.7))(astro@7.5.2(@types/node@24.19.5)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(effect@4.2.1)(h3@1.15.11)(hono@4.13.27)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+        version: 3.2.2(@aws-sdk/client-s3@3.1189.0)(@aws-sdk/s3-presigned-post@3.1189.0)(@aws-sdk/s3-request-presigner@3.1189.0)(@opentelemetry/api@1.10.0)(ai@7.1.10(zod@4.6.7))(astro@7.5.2(@types/node@24.19.5)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(effect@4.2.1)(h3@1.15.11)(hono@4.13.27)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
       varlock:
         specifier: 'catalog:'
         version: 1.25.0
@@ -807,7 +807,7 @@ importers:
         version: link:../utils
       '@sentry/nextjs':
         specifier: 'catalog:'
-        version: 11.20.0(@cloudflare/workers-types@5.20261216.1)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
+        version: 11.20.0(@cloudflare/workers-types@5.20261216.1)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       varlock:
         specifier: 'catalog:'
         version: 1.25.0
@@ -832,7 +832,7 @@ importers:
         version: 0.5.2
       next:
         specifier: catalog:next
-        version: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+        version: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       react:
         specifier: catalog:react
         version: 19.3.1
@@ -894,8 +894,8 @@ importers:
 
 packages:
 
-  '@ai-sdk/gateway@4.0.171':
-    resolution: {integrity: sha512-3GF5P/pwz1LCgCPDcJwVGD21AhjPHlgdLQHk5AJe1eQf287vNq4mPB/3S9rYQJXBfQoPFyuzgUXteENLmTWhDg==}
+  '@ai-sdk/gateway@4.0.172':
+    resolution: {integrity: sha512-vYiZJE92ZOJUB9F5s5sCN8UpWeBKhGIyRO63aq35OmTaPKDdJHof66mOevmddPrlbKjXp7XT2W97itm+0ZhtAw==}
     engines: {node: '>=22'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -916,8 +916,8 @@ packages:
     resolution: {integrity: sha512-hfYfaDo18341zYMhsVHZdM6B0RpLxts4Cc45855/PI+LGRVIbebPvpqpsbGtHpMOsL3hMHw8EKDG+wXPinl0vw==}
     engines: {node: '>=22'}
 
-  '@ai-sdk/react@4.0.205':
-    resolution: {integrity: sha512-P3QTistY0CeC2ciWeEaVbgVO6GrG2Br3y9gSKeIUI0d0QAHd5vfRpP578niq68nRb9xaEZmW0OZhb7qxysajSw==}
+  '@ai-sdk/react@4.0.206':
+    resolution: {integrity: sha512-ggTo83I4+PoUziLtbLstzzpJCOMXOg9mNa5s7ChD4CsHSRCMUo9zzDqT5RcnWwnarINnSAk02vsp50Xrl836ow==}
     engines: {node: '>=22'}
     peerDependencies:
       react: ^18 || ~19.0.1 || ~19.1.2 || ^19.2.1
@@ -2578,8 +2578,8 @@ packages:
     cpu: [arm64]
     os: [darwin]
 
-  '@next/swc-darwin-arm64@16.5.2':
-    resolution: {integrity: sha512-tDlQYnmmVv6Jh9H05HfH1jzBf/cHSRUtUAgEo0v0XJzoZST/F17xqNBLGKrBvFRgA6t+9twoUNd/kgeSaQeFBg==}
+  '@next/swc-darwin-arm64@16.5.3':
+    resolution: {integrity: sha512-xo53+fVGnnL/jeFeLj0UvT9b1DV7g7MMok5prtyeyfZTITRXwEJCTZbD1i1GMB/imHrhgdRHoPyo7fZKxmIb4w==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
@@ -2590,8 +2590,8 @@ packages:
     cpu: [x64]
     os: [darwin]
 
-  '@next/swc-darwin-x64@16.5.2':
-    resolution: {integrity: sha512-sVVJuo9MQJM/GXIJHzUQqtUFzN/7SdK06X1Yexl60EngA1LMPeu+A8JanqtwbwoFVn3Q9tXTiFzQtMdzhgB9OQ==}
+  '@next/swc-darwin-x64@16.5.3':
+    resolution: {integrity: sha512-UvvF2wy1pJ/wWflVN5JyfGv2LZjJis9DkubPA3sEtEs6VQ6iYYycmCo4E90BluPY18QVm6cBgRShrpMAKpzzkA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
@@ -2603,8 +2603,8 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@next/swc-linux-arm64-gnu@16.5.2':
-    resolution: {integrity: sha512-EiVlglcLpZPTWiZI2ly12mNAgEQYzg4JGFTcW6kgDwfVIOksgwCYcNVBjyf3YOJqYy4CAfOGhCocpJBPn8VYTg==}
+  '@next/swc-linux-arm64-gnu@16.5.3':
+    resolution: {integrity: sha512-WkT2WuWhFtTstXYxzg+v3tHkZb/+9ju4+ymnkUfcVGEFq7/gMFHTkgytLeirT8H9F3sHPvruCqIvrjfDoK2zTg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
@@ -2617,8 +2617,8 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@next/swc-linux-arm64-musl@16.5.2':
-    resolution: {integrity: sha512-43ewZ5oYhKAoDmuW/oz2rO9a9kmmY+qurNiysLai4v28kJZq+pMT9b7guk3Iac8LSiM91IrHC6L0dmEqcMoHjQ==}
+  '@next/swc-linux-arm64-musl@16.5.3':
+    resolution: {integrity: sha512-SE6N1V+VNpyubI5A0ubBsFs2KLqyUoGLWdR79Wbm5K1xyzOO/37LbYREyQ+8DZtkZajTqDd0trj/9WMV7NNb7g==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
@@ -2631,8 +2631,8 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@next/swc-linux-x64-gnu@16.5.2':
-    resolution: {integrity: sha512-vT0YsV7Q6Jlo5f3ChUAaYsAJQXQu5rxvIFktzmu9lxsnYKODGUT2PYW+LQrIn6MuDG6GF5JqeR71PainF0VmSg==}
+  '@next/swc-linux-x64-gnu@16.5.3':
+    resolution: {integrity: sha512-a4NaZ57dpkNJdm82l+tzHht5LzPuM5zlHQ1dQfBAP2WMNSREJc9DGI34QHCHuKb6i5CrrvtG0nyaeTTdZoMLMA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
@@ -2645,8 +2645,8 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@next/swc-linux-x64-musl@16.5.2':
-    resolution: {integrity: sha512-YFJUq27gJmRiuQ92UQU3zsvoQ3iLq5N7jnsqzaQc0W3L7xjI3nosEhtoOD7ln6bTNOy7varNIFNBLjK2rTcCrg==}
+  '@next/swc-linux-x64-musl@16.5.3':
+    resolution: {integrity: sha512-fTRp3ylpYTflgPS0mK5JI0zQVpux2wO8plcuXA/NUb1QsvfGejG4uQREWtiGLwYePQy12UL/QbtUEUXPEbCC1Q==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
@@ -2658,8 +2658,8 @@ packages:
     cpu: [arm64]
     os: [win32]
 
-  '@next/swc-win32-arm64-msvc@16.5.2':
-    resolution: {integrity: sha512-BJEO7Vx1mmXCEHy65qMDx2/WUoNMyPPmLCcbpHf2XHSplUcS95YgjsbbSgVfE8Xh/ZbF9g1kX8MChFMBEnzI/A==}
+  '@next/swc-win32-arm64-msvc@16.5.3':
+    resolution: {integrity: sha512-zcyCKbHd5ICLWYVSxZlbexmkMsnMk0p+1n7/ZU2YiVOQ1A/hYBuxcJJxNBzb+DyTn09hxSpFiO7psgbBT0dxNg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
@@ -2670,8 +2670,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@next/swc-win32-x64-msvc@16.5.2':
-    resolution: {integrity: sha512-2iGciBX7tkc7DxJ4VsqDVt7QcmY4F7fUc7Rtgx8IhPpWEF6ghnxUjQdNqZ1TyHnKdHmrzW3b81LSlijwzPtfmA==}
+  '@next/swc-win32-x64-msvc@16.5.3':
+    resolution: {integrity: sha512-TwnpMTU8jLdN/bPCQpCebVV/8piHpVtp8hbKWoowMWNJnclFgWAgO9kfdqiFTes8E7CofNZSgOL6rgHh8NodUA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
@@ -4780,33 +4780,33 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@turbo/darwin-64@2.11.16':
-    resolution: {integrity: sha512-aAr51BpWcjhMxKGZVvwW7pndXpG1VpZChdxmsCkx1s76QfppWn5Fk+KNdnkZcgssYZ16VtY6+9JAh6YSrZEPLg==}
+  '@turbo/darwin-64@2.11.17':
+    resolution: {integrity: sha512-MpAFeWLH3DSXtT/N47Ix8LceqMuFXiPc9PBkRSu7vcx+0rUcQwzWP0SOfhxeceKxcoyT15H4LTxKb8JCwtrE8Q==}
     cpu: [x64]
     os: [darwin]
 
-  '@turbo/darwin-arm64@2.11.16':
-    resolution: {integrity: sha512-tLBvoJGvPmO+nTzmJJo+UENn1n376IngVZYHekygs8cgeVr9cKlDeGAwY+Q8vUbs7LRamO/BETa/VwWe7BWO6Q==}
+  '@turbo/darwin-arm64@2.11.17':
+    resolution: {integrity: sha512-vlLEfRblrxKhhe+V2GjogzaLK0r1KmHljcnll+ZPtfJ8Ywt9RANhey1i7P6wFgxU30My0MBW2Ud+aYiyXe0Gig==}
     cpu: [arm64]
     os: [darwin]
 
-  '@turbo/linux-64@2.11.16':
-    resolution: {integrity: sha512-i/zM+F63oz669vC7QkpINstE+L/7QiQEImMUBWV6QEcVvjeSr7ZEQmM0o0pW13JYglyc321nEHLRNHj0FGW4nQ==}
+  '@turbo/linux-64@2.11.17':
+    resolution: {integrity: sha512-5mMPoTqd0t/ysG/C8MwVzGtYvEd6D5X7TfUfLho7sgHwVkpo4qZCuK2xvkpA03dr54yVSDS0PDqdiR8eDylEaA==}
     cpu: [x64]
     os: [android, linux]
 
-  '@turbo/linux-arm64@2.11.16':
-    resolution: {integrity: sha512-1dvIrhaHQXxqF4+b7kJ6F+3vul9VlzpveZVvZS/1SA5b6iDsSa1kbpgCdDw3KoYLK0x6MssxzevpEMIvnmsNlQ==}
+  '@turbo/linux-arm64@2.11.17':
+    resolution: {integrity: sha512-Zn6KWvQHJXdhionK/dshA7AQSdu6x/vwpG2COXWJo6za3b93bHVYJnHilKbGtTuom+X1qMtmyySC2iLnKtW/Lw==}
     cpu: [arm64]
     os: [android, linux]
 
-  '@turbo/windows-64@2.11.16':
-    resolution: {integrity: sha512-6AA1QU64VK9lrs02s7KjR2NhzKZorpuFMKPFV/VkOY+O0aQ8jplQ0zT3TO2AlDAllZohn6cyu26xrPnT5Eid4A==}
+  '@turbo/windows-64@2.11.17':
+    resolution: {integrity: sha512-KMDGd+pWezbzjY8u7ThpDTUdAjMq0joj+SlfjgFCiMTf0vuQgvFE1YEd4vQydeHWYao7MZrvYIf2fJMrkA9IUw==}
     cpu: [x64]
     os: [win32]
 
-  '@turbo/windows-arm64@2.11.16':
-    resolution: {integrity: sha512-YVaD0/pmFWUXy/CrgI35vASCRpyIAJmvyY7oZ/nXJYtYSFmfrZWErofckpnMaTgJMSAgV1oJr+Pv6/0izMKpeA==}
+  '@turbo/windows-arm64@2.11.17':
+    resolution: {integrity: sha512-5/uqWt1QcGV9uMcIhAwVmr3iN4KiQNV6a16+MgXjl77Qqcg+guwerDfwvWoJ6vqEIz3oY6srD+NLbUWSNcGScQ==}
     cpu: [arm64]
     os: [win32]
 
@@ -4992,9 +4992,16 @@ packages:
   '@vercel/cli-config@0.5.0':
     resolution: {integrity: sha512-ERn+yBAmw/SpMRZnA1CAIUxG2RfA+KbQqLtN41AltXxZSyTDVHfXoZprmXrCVIEQmYdWOQ7grmfyESTAS+K7yA==}
 
+  '@vercel/cli-config@0.6.1':
+    resolution: {integrity: sha512-2hW9CjHi0Ry+94F6BKIqVJg3s5X9Pe80AOHns3lNHaM3R/GLh5xVsOi0sY2uo97Vd6F50OmKaYKYt12BdMF5Ww==}
+
   '@vercel/cli-exec@1.1.0':
     resolution: {integrity: sha512-g7i9LUiBddzrXTi26DzMMbqcFGsKT++2f4ju+JjCVdpMFzVQz/K2eoossmvq0Ca7KryE4hpHcSAE2vY8fWct5Q==}
     engines: {node: '>= 18'}
+
+  '@vercel/cli-exec@2.0.2':
+    resolution: {integrity: sha512-aHF6cO0yruJlX3qAQ3PvPMmOE089gIeWCMFmfqSXOpFPtBaHkh8Tdf2+k7dFDW8qzjWNpG9i7vFNrsYO2m8ywA==}
+    engines: {node: '>= 22'}
 
   '@vercel/config@0.16.0':
     resolution: {integrity: sha512-fNnyP8D/gLTzugBS4NKSk9NEs6+WQ8EcEyO96C1PSJRIdqHO6mElNLcKyGbOtz6TLjgCwXHBxTyLpB2AgFRpwQ==}
@@ -5054,13 +5061,13 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  '@vercel/oidc@3.2.0':
-    resolution: {integrity: sha512-UycprH3T6n3jH0k44NHMa7pnFHGu/N05MjojYr+Mc6I7obkoLIJujSWwin1pCvdy/eOxrI/l3uDLQsmcrOb4ug==}
-    engines: {node: '>= 20'}
-
   '@vercel/oidc@5.1.0':
     resolution: {integrity: sha512-u7jSyOM33gBbBtkEqJ5zt3Nwgzb9g1tupcHiWCYO4D9UugJKS/H6y2xnZoeWJAS5kWMXy6cwOJlfi0bvTgwLtA==}
     engines: {node: '>= 20'}
+
+  '@vercel/oidc@6.0.3':
+    resolution: {integrity: sha512-fZ1vuZwhE7QKQgMJyyS4gb/cE8nWrQx1GdANKe6IoflYa0LwzC6PvUW2F3tWQkWMgKoEQ31ouZP6ZugBhKVsaA==}
+    engines: {node: '>= 22'}
 
   '@vercel/routing-utils@6.6.2':
     resolution: {integrity: sha512-1oc/cxtSf8v/LXxvHhdMGCqSXSBLhkyCxd2fXNoGYJ/nk9VRtyQvfFkREYdUU+C4Dyi5rgcx6+Kznv6ooGndZg==}
@@ -5179,8 +5186,8 @@ packages:
     resolution: {integrity: sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==}
     engines: {node: '>= 14'}
 
-  ai@7.1.9:
-    resolution: {integrity: sha512-7ZsRV2Xpc8Z+rKYYRDC9vDfzZ3yD+rs8ZRmx69IoImtB+3Mr8gC0KiRP0y7FNdhLhMoJlpHIua1LH44HTTCeYQ==}
+  ai@7.1.10:
+    resolution: {integrity: sha512-jbWgVecrlALlgvVU5gU9tlk4+5uDnXozj8qyLbVgDHbLMrZRQjOFVHFC3Mg+AR8My3mBJ26+bih/xxVEJFVkOg==}
     engines: {node: '>=22'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -7372,8 +7379,8 @@ packages:
       sass:
         optional: true
 
-  next@16.5.2:
-    resolution: {integrity: sha512-FyzA37Qy2PyYXfu8otcZVJc/qnKlzfruypVegdfeSUmA34QQOQHDZ1iYcKLlLMOCDa7i72FE9M3FfhyZblYuYw==}
+  next@16.5.3:
+    resolution: {integrity: sha512-B70cRnJcU6bYtTNOp3dA2kQypTQ1hLvqUvKqK/nsuRDXOj6dMpsC3KLk2AFCE3ZAM22/9ZRRbnOkuonQN4k1tA==}
     engines: {node: '>=20.9.0'}
     hasBin: true
     peerDependencies:
@@ -8312,8 +8319,8 @@ packages:
     engines: {node: '>=16.20.0'}
     hasBin: true
 
-  turbo@2.11.16:
-    resolution: {integrity: sha512-Ut0tuEUux6VniivDtLdxKN/qWNZGck/kVId1niAco5XXt4xJjeUMJ1OubOEf5ueBOGenTy4l/yBB1QBvZZpBsQ==}
+  turbo@2.11.17:
+    resolution: {integrity: sha512-ISA2d/v3zKaj1OCzV+KX6kAzjU44x0+1p6YrP+NYWzxm7L4CoXwxFAJhzpWEsMmTwOs8bFiV8ms8olpu8QTY0w==}
     hasBin: true
 
   tw-animate-css@1.4.0:
@@ -8837,11 +8844,11 @@ packages:
 
 snapshots:
 
-  '@ai-sdk/gateway@4.0.171(zod@4.6.7)':
+  '@ai-sdk/gateway@4.0.172(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 4.0.42
       '@ai-sdk/provider-utils': 5.0.94(zod@4.6.7)
-      '@vercel/oidc': 3.2.0
+      '@vercel/oidc': 6.0.3
       zod: 4.6.7
 
   '@ai-sdk/mcp@2.0.117(zod@4.6.7)':
@@ -8864,12 +8871,12 @@ snapshots:
     dependencies:
       json-schema: 0.4.0
 
-  '@ai-sdk/react@4.0.205(react@19.3.1)(zod@4.6.7)':
+  '@ai-sdk/react@4.0.206(react@19.3.1)(zod@4.6.7)':
     dependencies:
       '@ai-sdk/mcp': 2.0.117(zod@4.6.7)
       '@ai-sdk/provider': 4.0.42
       '@ai-sdk/provider-utils': 5.0.94(zod@4.6.7)
-      ai: 7.1.9(zod@4.6.7)
+      ai: 7.1.10(zod@4.6.7)
       react: 19.3.1
       swr: 2.5.1(react@19.3.1)
       throttleit: 2.1.0
@@ -9195,10 +9202,10 @@ snapshots:
       is-docker: 4.0.0
       package-manager-detector: 1.10.0
 
-  '@astrojs/vercel@11.0.22(@aws-sdk/credential-provider-web-identity@3.973.1)(astro@7.5.2(@types/node@22.20.8)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)(rollup@4.71.1)(ws@8.23.3)':
+  '@astrojs/vercel@11.0.22(@aws-sdk/credential-provider-web-identity@3.973.1)(astro@7.5.2(@types/node@22.20.8)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)(rollup@4.71.1)(ws@8.23.3)':
     dependencies:
       '@astrojs/internal-helpers': 0.13.3
-      '@vercel/analytics': 2.0.1(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)
+      '@vercel/analytics': 2.0.1(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)
       '@vercel/functions': 3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3)
       '@vercel/nft': 1.11.23(rollup@4.71.1)
       '@vercel/routing-utils': 6.6.4
@@ -10163,12 +10170,12 @@ snapshots:
   '@fallow-cli/win32-x64-msvc@3.57.0':
     optional: true
 
-  '@flags-sdk/statsig@0.3.1(@aws-sdk/credential-provider-web-identity@3.973.1)(@opentelemetry/api@1.10.0)(@vercel/edge-config@1.5.1(@opentelemetry/api@1.10.0)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)))(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))':
+  '@flags-sdk/statsig@0.3.1(@aws-sdk/credential-provider-web-identity@3.973.1)(@opentelemetry/api@1.10.0)(@vercel/edge-config@1.5.1(@opentelemetry/api@1.10.0)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)))(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))':
     dependencies:
       '@vercel/functions': 1.6.0(@aws-sdk/credential-provider-web-identity@3.973.1)
-      '@vercel/global-config': 1.5.1(@opentelemetry/api@1.10.0)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))
+      '@vercel/global-config': 1.5.1(@opentelemetry/api@1.10.0)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))
       statsig-node-lite: 0.5.4
-      statsig-node-vercel: 0.7.0(@vercel/edge-config@1.5.1(@opentelemetry/api@1.10.0)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)))
+      statsig-node-vercel: 0.7.0(@vercel/edge-config@1.5.1(@opentelemetry/api@1.10.0)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)))
     transitivePeerDependencies:
       - '@aws-sdk/credential-provider-web-identity'
       - '@opentelemetry/api'
@@ -10488,49 +10495,49 @@ snapshots:
   '@next/swc-darwin-arm64@16.5.0':
     optional: true
 
-  '@next/swc-darwin-arm64@16.5.2':
+  '@next/swc-darwin-arm64@16.5.3':
     optional: true
 
   '@next/swc-darwin-x64@16.5.0':
     optional: true
 
-  '@next/swc-darwin-x64@16.5.2':
+  '@next/swc-darwin-x64@16.5.3':
     optional: true
 
   '@next/swc-linux-arm64-gnu@16.5.0':
     optional: true
 
-  '@next/swc-linux-arm64-gnu@16.5.2':
+  '@next/swc-linux-arm64-gnu@16.5.3':
     optional: true
 
   '@next/swc-linux-arm64-musl@16.5.0':
     optional: true
 
-  '@next/swc-linux-arm64-musl@16.5.2':
+  '@next/swc-linux-arm64-musl@16.5.3':
     optional: true
 
   '@next/swc-linux-x64-gnu@16.5.0':
     optional: true
 
-  '@next/swc-linux-x64-gnu@16.5.2':
+  '@next/swc-linux-x64-gnu@16.5.3':
     optional: true
 
   '@next/swc-linux-x64-musl@16.5.0':
     optional: true
 
-  '@next/swc-linux-x64-musl@16.5.2':
+  '@next/swc-linux-x64-musl@16.5.3':
     optional: true
 
   '@next/swc-win32-arm64-msvc@16.5.0':
     optional: true
 
-  '@next/swc-win32-arm64-msvc@16.5.2':
+  '@next/swc-win32-arm64-msvc@16.5.3':
     optional: true
 
   '@next/swc-win32-x64-msvc@16.5.0':
     optional: true
 
-  '@next/swc-win32-x64-msvc@16.5.2':
+  '@next/swc-win32-x64-msvc@16.5.3':
     optional: true
 
   '@noble/ciphers@2.5.0': {}
@@ -10551,9 +10558,9 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.20.5
 
-  '@nosecone/next@1.17.0(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))':
+  '@nosecone/next@1.17.0(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))':
     dependencies:
-      next: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+      next: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       nosecone: 1.17.0
 
   '@openapi-spec/downgrader@0.11.0':
@@ -10564,12 +10571,12 @@ snapshots:
 
   '@openapi-spec/types@0.11.0': {}
 
-  '@opencoredev/email-sdk@3.1.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(ai@7.1.9(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@opencoredev/email-sdk@3.1.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(ai@7.1.10(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       nodemailer: 10.6.7
     optionalDependencies:
       '@react-email/render': 2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      ai: 7.1.9(zod@4.6.7)
+      ai: 7.1.10(zod@4.6.7)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
@@ -10590,13 +10597,13 @@ snapshots:
       '@orpc/shared': 2.0.0-beta.55
       '@standard-schema/spec': 1.1.0
 
-  '@orpc/evlog@2.0.0-beta.55(crossws@0.3.5)(evlog@2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.9(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))':
+  '@orpc/evlog@2.0.0-beta.55(crossws@0.3.5)(evlog@2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.10(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))':
     dependencies:
       '@orpc/client': 2.0.0-beta.55
       '@orpc/server': 2.0.0-beta.55(crossws@0.3.5)
       '@orpc/shared': 2.0.0-beta.55
       '@standard-server/core': 0.16.0
-      evlog: 2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.9(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
+      evlog: 2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.10(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
     transitivePeerDependencies:
       - crossws
       - fastify
@@ -11507,7 +11514,7 @@ snapshots:
     dependencies:
       '@sentry/core': 11.20.0
 
-  '@sentry/nextjs@11.20.0(@cloudflare/workers-types@5.20261216.1)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))':
+  '@sentry/nextjs@11.20.0(@cloudflare/workers-types@5.20261216.1)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@opentelemetry/api': 1.10.0
       '@rollup/plugin-commonjs': 28.0.1(rollup@4.71.1)
@@ -11522,7 +11529,7 @@ snapshots:
       '@sentry/server-runtime-injection': 11.20.0
       '@sentry/server-utils': 11.20.0
       '@sentry/vercel-edge': 11.20.0
-      next: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+      next: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       rollup: 4.71.1
       stacktrace-parser: 0.1.11
     transitivePeerDependencies:
@@ -12038,22 +12045,22 @@ snapshots:
   '@tsrs/win32-x64@7.1.0-rc.5':
     optional: true
 
-  '@turbo/darwin-64@2.11.16':
+  '@turbo/darwin-64@2.11.17':
     optional: true
 
-  '@turbo/darwin-arm64@2.11.16':
+  '@turbo/darwin-arm64@2.11.17':
     optional: true
 
-  '@turbo/linux-64@2.11.16':
+  '@turbo/linux-64@2.11.17':
     optional: true
 
-  '@turbo/linux-arm64@2.11.16':
+  '@turbo/linux-arm64@2.11.17':
     optional: true
 
-  '@turbo/windows-64@2.11.16':
+  '@turbo/windows-64@2.11.17':
     optional: true
 
-  '@turbo/windows-arm64@2.11.16':
+  '@turbo/windows-arm64@2.11.17':
     optional: true
 
   '@tybys/wasm-util@0.10.5':
@@ -12181,20 +12188,20 @@ snapshots:
       next: 16.5.0(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       varlock: 1.25.0
 
-  '@varlock/nextjs-integration@2.0.1(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(varlock@1.25.0)':
+  '@varlock/nextjs-integration@2.0.1(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(varlock@1.25.0)':
     dependencies:
-      next: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+      next: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       varlock: 1.25.0
     optional: true
 
-  '@varlock/nextjs-integration@2.0.1(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(varlock@1.25.0)':
+  '@varlock/nextjs-integration@2.0.1(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(varlock@1.25.0)':
     dependencies:
-      next: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+      next: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       varlock: 1.25.0
 
-  '@vercel/analytics@2.0.1(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)':
+  '@vercel/analytics@2.0.1(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)':
     optionalDependencies:
-      next: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+      next: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       react: 19.3.1
 
   '@vercel/cli-config@0.5.0':
@@ -12202,7 +12209,16 @@ snapshots:
       xdg-app-paths: 5.1.0
       zod: 4.6.7
 
+  '@vercel/cli-config@0.6.1':
+    dependencies:
+      xdg-app-paths: 5.1.0
+      zod: 4.6.7
+
   '@vercel/cli-exec@1.1.0':
+    dependencies:
+      execa: 5.1.1
+
+  '@vercel/cli-exec@2.0.2':
     dependencies:
       execa: 5.1.1
 
@@ -12212,12 +12228,12 @@ snapshots:
       pretty-cache-header: 1.0.0
       zod: 4.6.7
 
-  '@vercel/edge-config@1.5.1(@opentelemetry/api@1.10.0)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))':
+  '@vercel/edge-config@1.5.1(@opentelemetry/api@1.10.0)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))':
     dependencies:
       '@vercel/global-config-fs': 0.1.0
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
-      next: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+      next: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
 
   '@vercel/functions@1.6.0(@aws-sdk/credential-provider-web-identity@3.973.1)':
     optionalDependencies:
@@ -12232,12 +12248,12 @@ snapshots:
 
   '@vercel/global-config-fs@0.1.0': {}
 
-  '@vercel/global-config@1.5.1(@opentelemetry/api@1.10.0)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))':
+  '@vercel/global-config@1.5.1(@opentelemetry/api@1.10.0)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))':
     dependencies:
       '@vercel/global-config-fs': 0.1.0
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
-      next: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+      next: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
 
   '@vercel/nft@1.11.23(rollup@4.71.1)':
     dependencies:
@@ -12258,12 +12274,15 @@ snapshots:
       - rollup
       - supports-color
 
-  '@vercel/oidc@3.2.0': {}
-
   '@vercel/oidc@5.1.0':
     dependencies:
       '@vercel/cli-config': 0.5.0
       '@vercel/cli-exec': 1.1.0
+
+  '@vercel/oidc@6.0.3':
+    dependencies:
+      '@vercel/cli-config': 0.6.1
+      '@vercel/cli-exec': 2.0.2
 
   '@vercel/routing-utils@6.6.2':
     dependencies:
@@ -12354,9 +12373,9 @@ snapshots:
 
   '@workflow/serde@4.1.0': {}
 
-  '@zanreal/nemo@3.0.2(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))':
+  '@zanreal/nemo@3.0.2(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))':
     dependencies:
-      next: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+      next: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       path-to-regexp: 6.3.0
 
   abbrev@3.0.1: {}
@@ -12383,9 +12402,9 @@ snapshots:
 
   agent-base@7.1.4: {}
 
-  ai@7.1.9(zod@4.6.7):
+  ai@7.1.10(zod@4.6.7):
     dependencies:
-      '@ai-sdk/gateway': 4.0.171(zod@4.6.7)
+      '@ai-sdk/gateway': 4.0.172(zod@4.6.7)
       '@ai-sdk/provider': 4.0.42
       '@ai-sdk/provider-utils': 5.0.94(zod@4.6.7)
       zod: 4.6.7
@@ -12678,7 +12697,7 @@ snapshots:
 
   baseline-browser-mapping@2.11.44: {}
 
-  better-auth@1.7.30(@opentelemetry/api@1.10.0)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@cloudflare/workers-types@5.20261216.1)(@effect/sql-d1@4.2.1(effect@4.2.1))(@opentelemetry/api@1.10.0)(@upstash/redis@1.41.1)(effect@4.2.1)(postgres@3.4.11)(zod@4.6.7))(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21):
+  better-auth@1.7.30(@opentelemetry/api@1.10.0)(drizzle-kit@1.0.0-rc.5-ab785fc)(drizzle-orm@1.0.0-rc.5-ab785fc(@cloudflare/workers-types@5.20261216.1)(@effect/sql-d1@4.2.1(effect@4.2.1))(@opentelemetry/api@1.10.0)(@upstash/redis@1.41.1)(effect@4.2.1)(postgres@3.4.11)(zod@4.6.7))(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21):
     dependencies:
       '@better-auth/core': 1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(@opentelemetry/api@1.10.0)(better-call@1.4.6(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5)
       '@better-auth/drizzle-adapter': 1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(@opentelemetry/api@1.10.0)(better-call@1.4.6(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.5.2)(drizzle-orm@1.0.0-rc.5-ab785fc(@cloudflare/workers-types@5.20261216.1)(@effect/sql-d1@4.2.1(effect@4.2.1))(@opentelemetry/api@1.10.0)(@upstash/redis@1.41.1)(effect@4.2.1)(postgres@3.4.11)(zod@4.6.7))
@@ -12700,7 +12719,7 @@ snapshots:
     optionalDependencies:
       drizzle-kit: 1.0.0-rc.5-ab785fc
       drizzle-orm: 1.0.0-rc.5-ab785fc(@cloudflare/workers-types@5.20261216.1)(@effect/sql-d1@4.2.1(effect@4.2.1))(@opentelemetry/api@1.10.0)(@upstash/redis@1.41.1)(effect@4.2.1)(postgres@3.4.11)(zod@4.6.7)
-      next: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+      next: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       solid-js: 1.9.21
@@ -12720,14 +12739,14 @@ snapshots:
     dependencies:
       file-uri-to-path: 1.0.0
 
-  blume@2.3.0(@aws-sdk/credential-provider-web-identity@3.973.1)(@shikijs/themes@4.6.1)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(babel-plugin-react-compiler@1.0.0)(csstype@3.2.4)(esbuild@0.28.2)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(preact@10.29.8)(prettier@3.10.3)(rollup@4.71.1)(vite@8.4.4(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(ws@8.23.3)(yaml@2.9.1):
+  blume@2.3.0(@aws-sdk/credential-provider-web-identity@3.973.1)(@shikijs/themes@4.6.1)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(babel-plugin-react-compiler@1.0.0)(csstype@3.2.4)(esbuild@0.28.2)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(preact@10.29.8)(prettier@3.10.3)(rollup@4.71.1)(vite@8.4.4(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(ws@8.23.3)(yaml@2.9.1):
     dependencies:
       '@astrojs/check': 0.9.12(prettier@3.10.3)(typescript@6.0.3)
       '@astrojs/markdown-satteri': 0.4.10
       '@astrojs/mdx': 8.2.0(@astrojs/markdown-satteri@0.4.10)(astro@7.5.2(@types/node@22.20.8)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       '@astrojs/node': 11.2.1(astro@7.5.2(@types/node@22.20.8)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       '@astrojs/react': 7.1.10(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(babel-plugin-react-compiler@1.0.0)(oxc-transform-react@0.145.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.4(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
-      '@astrojs/vercel': 11.0.22(@aws-sdk/credential-provider-web-identity@3.973.1)(astro@7.5.2(@types/node@22.20.8)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)(rollup@4.71.1)(ws@8.23.3)
+      '@astrojs/vercel': 11.0.22(@aws-sdk/credential-provider-web-identity@3.973.1)(astro@7.5.2(@types/node@22.20.8)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)(rollup@4.71.1)(ws@8.23.3)
       '@clack/prompts': 1.9.0
       '@iconify-json/lucide': 1.2.167
       '@iconify/types': 2.0.0
@@ -12745,9 +12764,9 @@ snapshots:
       '@types/hast': 3.0.5
       '@types/mdast': 4.0.4
       '@types/node': 22.20.8
-      '@vercel/analytics': 2.0.1(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)
+      '@vercel/analytics': 2.0.1(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1)
       '@vitejs/plugin-react': 6.1.1(babel-plugin-react-compiler@1.0.0)(oxc-transform-react@0.145.0)(vite@8.4.4(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
-      ai: 7.1.9(zod@4.6.7)
+      ai: 7.1.10(zod@4.6.7)
       astro: 7.5.2(@types/node@22.20.8)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
       chokidar: 5.0.0
       citty: 0.2.2
@@ -13417,22 +13436,22 @@ snapshots:
     dependencies:
       eventsource-parser: 3.1.1
 
-  evlog@2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.9(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)):
+  evlog@2.40.1(@orpc/server@2.0.0-beta.55(crossws@0.3.5))(ai@7.1.10(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)):
     optionalDependencies:
       '@orpc/server': 2.0.0-beta.55(crossws@0.3.5)
-      ai: 7.1.9(zod@4.6.7)
+      ai: 7.1.10(zod@4.6.7)
       effect: 4.2.1
       express: 5.3.0
       h3: 1.15.11
       hono: 4.13.27
-      next: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+      next: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       ofetch: 1.5.1
       react: 19.3.1
       vite: 8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
 
-  evlog@2.40.1(ai@7.1.9(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.0(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)):
+  evlog@2.40.1(ai@7.1.10(zod@4.6.7))(effect@4.2.1)(express@5.3.0)(h3@1.15.11)(hono@4.13.27)(next@16.5.0(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(ofetch@1.5.1)(react@19.3.1)(vite@8.4.4(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)):
     optionalDependencies:
-      ai: 7.1.9(zod@4.6.7)
+      ai: 7.1.10(zod@4.6.7)
       effect: 4.2.1
       express: 5.3.0
       h3: 1.15.11
@@ -13590,7 +13609,7 @@ snapshots:
     dependencies:
       minimatch: 5.1.9
 
-  files-sdk@3.2.2(@aws-sdk/client-s3@3.1189.0)(@aws-sdk/s3-presigned-post@3.1189.0)(@aws-sdk/s3-request-presigner@3.1189.0)(@opentelemetry/api@1.10.0)(ai@7.1.9(zod@4.6.7))(astro@7.5.2(@types/node@24.19.5)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(effect@4.2.1)(h3@1.15.11)(hono@4.13.27)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7):
+  files-sdk@3.2.2(@aws-sdk/client-s3@3.1189.0)(@aws-sdk/s3-presigned-post@3.1189.0)(@aws-sdk/s3-request-presigner@3.1189.0)(@opentelemetry/api@1.10.0)(ai@7.1.10(zod@4.6.7))(astro@7.5.2(@types/node@24.19.5)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(effect@4.2.1)(h3@1.15.11)(hono@4.13.27)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7):
     dependencies:
       aws4fetch: 1.0.20
       commander: 15.1.0
@@ -13605,12 +13624,12 @@ snapshots:
       '@aws-sdk/s3-request-presigner': 3.1189.0
       '@modelcontextprotocol/sdk': 1.32.2(zod@4.6.7)
       '@opentelemetry/api': 1.10.0
-      ai: 7.1.9(zod@4.6.7)
+      ai: 7.1.10(zod@4.6.7)
       astro: 7.5.2(@types/node@24.19.5)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
       effect: 4.2.1
       h3: 1.15.11
       hono: 4.13.27
-      next: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+      next: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       zod: 4.6.7
@@ -13639,13 +13658,13 @@ snapshots:
       pkg-types: 1.3.1
       yaml: 2.9.1
 
-  flags@4.6.1(@opentelemetry/api@1.10.0)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  flags@4.6.1(@opentelemetry/api@1.10.0)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@edge-runtime/cookies': 5.0.2
       jose: 5.10.0
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
-      next: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+      next: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
@@ -14669,9 +14688,9 @@ snapshots:
       - babel-plugin-macros
       - varlock
 
-  next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0):
+  next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0):
     dependencies:
-      '@next/env': '@varlock/nextjs-integration@2.0.1(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(varlock@1.25.0)'
+      '@next/env': '@varlock/nextjs-integration@2.0.1(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(varlock@1.25.0)'
       '@next/safe-image-optimization': 0.0.5
       '@swc/helpers': 0.5.24
       baseline-browser-mapping: 2.11.44
@@ -14681,14 +14700,14 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       styled-jsx: 5.1.6(react@19.3.1)
     optionalDependencies:
-      '@next/swc-darwin-arm64': 16.5.2
-      '@next/swc-darwin-x64': 16.5.2
-      '@next/swc-linux-arm64-gnu': 16.5.2
-      '@next/swc-linux-arm64-musl': 16.5.2
-      '@next/swc-linux-x64-gnu': 16.5.2
-      '@next/swc-linux-x64-musl': 16.5.2
-      '@next/swc-win32-arm64-msvc': 16.5.2
-      '@next/swc-win32-x64-msvc': 16.5.2
+      '@next/swc-darwin-arm64': 16.5.3
+      '@next/swc-darwin-x64': 16.5.3
+      '@next/swc-linux-arm64-gnu': 16.5.3
+      '@next/swc-linux-arm64-musl': 16.5.3
+      '@next/swc-linux-x64-gnu': 16.5.3
+      '@next/swc-linux-x64-musl': 16.5.3
+      '@next/swc-win32-arm64-msvc': 16.5.3
+      '@next/swc-win32-x64-msvc': 16.5.3
       '@opentelemetry/api': 1.10.0
       '@playwright/test': 1.65.2
       babel-plugin-react-compiler: 1.0.0
@@ -14701,9 +14720,9 @@ snapshots:
       - varlock
     optional: true
 
-  next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0):
+  next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0):
     dependencies:
-      '@next/env': '@varlock/nextjs-integration@2.0.1(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(varlock@1.25.0)'
+      '@next/env': '@varlock/nextjs-integration@2.0.1(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(varlock@1.25.0)'
       '@next/safe-image-optimization': 0.0.5
       '@swc/helpers': 0.5.24
       baseline-browser-mapping: 2.11.44
@@ -14713,14 +14732,14 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       styled-jsx: 5.1.6(react@19.3.1)
     optionalDependencies:
-      '@next/swc-darwin-arm64': 16.5.2
-      '@next/swc-darwin-x64': 16.5.2
-      '@next/swc-linux-arm64-gnu': 16.5.2
-      '@next/swc-linux-arm64-musl': 16.5.2
-      '@next/swc-linux-x64-gnu': 16.5.2
-      '@next/swc-linux-x64-musl': 16.5.2
-      '@next/swc-win32-arm64-msvc': 16.5.2
-      '@next/swc-win32-x64-msvc': 16.5.2
+      '@next/swc-darwin-arm64': 16.5.3
+      '@next/swc-darwin-x64': 16.5.3
+      '@next/swc-linux-arm64-gnu': 16.5.3
+      '@next/swc-linux-arm64-musl': 16.5.3
+      '@next/swc-linux-x64-gnu': 16.5.3
+      '@next/swc-linux-x64-musl': 16.5.3
+      '@next/swc-win32-arm64-msvc': 16.5.3
+      '@next/swc-win32-x64-msvc': 16.5.3
       '@opentelemetry/api': 1.10.0
       '@playwright/test': 1.65.2
       babel-plugin-react-compiler: 1.0.0
@@ -14778,12 +14797,12 @@ snapshots:
     dependencies:
       boolbase: 2.0.0
 
-  nuqs@2.10.3(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1):
+  nuqs@2.10.3(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react@19.3.1):
     dependencies:
       '@standard-schema/spec': 1.1.0
       react: 19.3.1
     optionalDependencies:
-      next: 16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
+      next: 16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0)
 
   nypm@0.6.12:
     dependencies:
@@ -15735,9 +15754,9 @@ snapshots:
     transitivePeerDependencies:
       - encoding
 
-  statsig-node-vercel@0.7.0(@vercel/edge-config@1.5.1(@opentelemetry/api@1.10.0)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))):
+  statsig-node-vercel@0.7.0(@vercel/edge-config@1.5.1(@opentelemetry/api@1.10.0)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))):
     dependencies:
-      '@vercel/edge-config': 1.5.1(@opentelemetry/api@1.10.0)(next@16.5.2(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))
+      '@vercel/edge-config': 1.5.1(@opentelemetry/api@1.10.0)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))
       statsig-node-lite: 0.4.4
     transitivePeerDependencies:
       - encoding
@@ -15912,14 +15931,14 @@ snapshots:
       '@tsrs/win32-arm64': 7.1.0-rc.5
       '@tsrs/win32-x64': 7.1.0-rc.5
 
-  turbo@2.11.16:
+  turbo@2.11.17:
     optionalDependencies:
-      '@turbo/darwin-64': 2.11.16
-      '@turbo/darwin-arm64': 2.11.16
-      '@turbo/linux-64': 2.11.16
-      '@turbo/linux-arm64': 2.11.16
-      '@turbo/windows-64': 2.11.16
-      '@turbo/windows-arm64': 2.11.16
+      '@turbo/darwin-64': 2.11.17
+      '@turbo/darwin-arm64': 2.11.17
+      '@turbo/linux-64': 2.11.17
+      '@turbo/linux-arm64': 2.11.17
+      '@turbo/windows-64': 2.11.17
+      '@turbo/windows-arm64': 2.11.17
 
   tw-animate-css@1.4.0: {}
 

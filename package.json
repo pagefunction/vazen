@@ -47,7 +47,7 @@
     "portless": "0.19.0",
     "rimraf": "6.1.5",
     "tsrs": "7.1.0-rc.5",
-    "turbo": "2.11.16",
+    "turbo": "2.11.17",
     "typescript": "catalog:",
     "ultracite": "8.3.2",
     "varlock": "catalog:"

@@ -31,7 +31,7 @@ catalog:
   varlock: 1.25.0
 catalogs:
   next:
-    next: 16.5.2
+    next: 16.5.3
   orpc:
     "@orpc/client": 2.0.0-beta.55
     "@orpc/evlog": 2.0.0-beta.55
