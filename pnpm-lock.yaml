@@ -446,8 +446,8 @@ importers:
         specifier: catalog:react
         version: 19.3.0(@types/react@19.3.4)
       '@vercel/config':
-        specifier: 0.16.0
-        version: 0.16.0
+        specifier: 0.16.2
+        version: 0.16.2
       babel-plugin-react-compiler:
         specifier: 1.0.0
         version: 1.0.0
@@ -5003,8 +5003,8 @@ packages:
     resolution: {integrity: sha512-aHF6cO0yruJlX3qAQ3PvPMmOE089gIeWCMFmfqSXOpFPtBaHkh8Tdf2+k7dFDW8qzjWNpG9i7vFNrsYO2m8ywA==}
     engines: {node: '>= 22'}
 
-  '@vercel/config@0.16.0':
-    resolution: {integrity: sha512-fNnyP8D/gLTzugBS4NKSk9NEs6+WQ8EcEyO96C1PSJRIdqHO6mElNLcKyGbOtz6TLjgCwXHBxTyLpB2AgFRpwQ==}
+  '@vercel/config@0.16.2':
+    resolution: {integrity: sha512-x4eiEePYJn7PUwiGuj+gK7bjLV9skr9DAqxWkpcy0lLnuZ5hcM10qI4/eM/uMwly5vYqVUUe/WvZXBfWVqC60w==}
     hasBin: true
 
   '@vercel/edge-config@1.5.1':
@@ -5068,9 +5068,6 @@ packages:
   '@vercel/oidc@6.0.3':
     resolution: {integrity: sha512-fZ1vuZwhE7QKQgMJyyS4gb/cE8nWrQx1GdANKe6IoflYa0LwzC6PvUW2F3tWQkWMgKoEQ31ouZP6ZugBhKVsaA==}
     engines: {node: '>= 22'}
-
-  '@vercel/routing-utils@6.6.2':
-    resolution: {integrity: sha512-1oc/cxtSf8v/LXxvHhdMGCqSXSBLhkyCxd2fXNoGYJ/nk9VRtyQvfFkREYdUU+C4Dyi5rgcx6+Kznv6ooGndZg==}
 
   '@vercel/routing-utils@6.6.4':
     resolution: {integrity: sha512-GKyPohh/5NeyM6wmjVpMlpnP8rp9DZkKW4If1k4sZQPt/EMJ5L2IrzWKhKfWBx9pif5ZTwRZMAnX6VfbIHstgQ==}
@@ -12222,9 +12219,9 @@ snapshots:
     dependencies:
       execa: 5.1.1
 
-  '@vercel/config@0.16.0':
+  '@vercel/config@0.16.2':
     dependencies:
-      '@vercel/routing-utils': 6.6.2
+      '@vercel/routing-utils': 6.6.4
       pretty-cache-header: 1.0.0
       zod: 4.6.7
 
@@ -12283,13 +12280,6 @@ snapshots:
     dependencies:
       '@vercel/cli-config': 0.6.1
       '@vercel/cli-exec': 2.0.2
-
-  '@vercel/routing-utils@6.6.2':
-    dependencies:
-      path-to-regexp: 6.1.0
-      path-to-regexp-updated: path-to-regexp@6.3.0
-    optionalDependencies:
-      ajv: 6.15.0
 
   '@vercel/routing-utils@6.6.4':
     dependencies:
