@@ -431,8 +431,8 @@ importers:
         specifier: catalog:tailwind
         version: 4.3.5
       '@tanstack/react-devtools':
-        specifier: 0.10.15
-        version: 0.10.15(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(csstype@3.2.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 0.10.17
+        version: 0.10.17(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(csstype@3.2.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/react-query-devtools':
         specifier: catalog:tanstack
         version: 5.108.9(@tanstack/react-query@5.108.9(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1)
@@ -4678,8 +4678,8 @@ packages:
     resolution: {integrity: sha512-MiBx6Ybr65MFatCnk8IJzhGxd4hvsvEap4aT0gXOC274rV4hm0UPNHxznB5KGYtu84aXrIAsJEBElqzdPe+eeg==}
     engines: {node: '>=18'}
 
-  '@tanstack/devtools@0.17.0':
-    resolution: {integrity: sha512-k0ElL62mtlJQ9hY8eSEBH67rG8my0a3WBEoYLH+RaKygqGrkuhtBVEf0WkgxooVsTY9inmBDrjDRL0VY5kUoYw==}
+  '@tanstack/devtools@0.17.2':
+    resolution: {integrity: sha512-Ga64Q5aClZPe7GyhhfHFjs4y5jqB5AVW+1xY5IVwyx2dyY1QF9W8CjbRtNgRK7I2qeqNKPmN9TB1oSeFYX3SMw==}
     engines: {node: '>=18'}
 
   '@tanstack/match-sorter-utils@9.2.6':
@@ -4692,8 +4692,8 @@ packages:
   '@tanstack/query-devtools@5.108.9':
     resolution: {integrity: sha512-cEFjN67tCiIZnEZF+DxtBJPzcgmbkoC4MTe841uyyTsEAbeY2XvPNc808oUETRsLXLrOCSOsVe5P5MyU/TXakA==}
 
-  '@tanstack/react-devtools@0.10.15':
-    resolution: {integrity: sha512-/PmIRlJfGDfkdgHIEUSw9Q8Eb+2o15MVhFzfujdbR9gj9DR/dDDctz7mWNp1bzy//WYaLFIisXC6SUGtcFPeZA==}
+  '@tanstack/react-devtools@0.10.17':
+    resolution: {integrity: sha512-rOyrMvzGxFvZda6RibQMAQ/1+Duifcvhhfg73rC+ZSB1z//NOAhDZ+qMq0xnul1fsFlzTpW7llFUNpnvxoxbsg==}
     engines: {node: '>=18'}
     peerDependencies:
       '@types/react': '>=16.8'
@@ -12037,7 +12037,7 @@ snapshots:
 
   '@tanstack/devtools-event-client@0.5.1': {}
 
-  '@tanstack/devtools@0.17.0(csstype@3.2.4)':
+  '@tanstack/devtools@0.17.2(csstype@3.2.4)':
     dependencies:
       '@neodrag/core': 3.0.0-next.11
       '@tanstack/devtools-client': 0.0.8
@@ -12068,9 +12068,9 @@ snapshots:
       solid-transition-group: 0.2.3(solid-js@1.9.21)
       superjson: 2.2.7
 
-  '@tanstack/react-devtools@0.10.15(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(csstype@3.2.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@tanstack/react-devtools@0.10.17(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(csstype@3.2.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@tanstack/devtools': 0.17.0(csstype@3.2.4)
+      '@tanstack/devtools': 0.17.2(csstype@3.2.4)
       '@types/react': 19.3.4
       '@types/react-dom': 19.3.0(@types/react@19.3.4)
       react: 19.3.1
