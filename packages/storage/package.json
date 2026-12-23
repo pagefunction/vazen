@@ -19,7 +19,7 @@
     "@aws-sdk/client-s3": "3.1189.0",
     "@aws-sdk/s3-presigned-post": "3.1189.0",
     "@aws-sdk/s3-request-presigner": "3.1189.0",
-    "files-sdk": "3.2.2",
+    "files-sdk": "3.2.3",
     "varlock": "catalog:"
   },
   "devDependencies": {

@@ -330,8 +330,8 @@ importers:
   apps/docs:
     dependencies:
       blume:
-        specifier: 2.3.1
-        version: 2.3.1(@aws-sdk/credential-provider-web-identity@3.973.1)(@shikijs/themes@4.6.1)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(babel-plugin-react-compiler@1.0.0)(csstype@3.2.4)(esbuild@0.28.2)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(preact@10.29.8)(prettier@3.10.3)(rollup@4.71.1)(vite@8.4.4(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(ws@8.23.3)(yaml@2.9.1)
+        specifier: 2.3.2
+        version: 2.3.2(@aws-sdk/credential-provider-web-identity@3.973.1)(@shikijs/themes@4.6.1)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(babel-plugin-react-compiler@1.0.0)(csstype@3.2.4)(esbuild@0.28.2)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(preact@10.29.8)(prettier@3.10.3)(rollup@4.71.1)(vite@8.4.4(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(ws@8.23.3)(yaml@2.9.1)
       react:
         specifier: catalog:react
         version: 19.3.1
@@ -787,8 +787,8 @@ importers:
         specifier: 3.1189.0
         version: 3.1189.0
       files-sdk:
-        specifier: 3.2.2
-        version: 3.2.2(@aws-sdk/client-s3@3.1189.0)(@aws-sdk/s3-presigned-post@3.1189.0)(@aws-sdk/s3-request-presigner@3.1189.0)(@opentelemetry/api@1.10.0)(ai@7.1.15(zod@4.6.7))(astro@7.5.2(@types/node@24.19.5)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(effect@4.2.1)(h3@1.15.11)(hono@4.13.27)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+        specifier: 3.2.3
+        version: 3.2.3(@aws-sdk/client-s3@3.1189.0)(@aws-sdk/s3-presigned-post@3.1189.0)(@aws-sdk/s3-request-presigner@3.1189.0)(@opentelemetry/api@1.10.0)(ai@7.1.15(zod@4.6.7))(astro@7.5.2(@types/node@24.19.5)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(effect@4.2.1)(h3@1.15.11)(hono@4.13.27)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
       varlock:
         specifier: 'catalog:'
         version: 1.25.0
@@ -5483,8 +5483,8 @@ packages:
   bindings@1.5.0:
     resolution: {integrity: sha512-p2q/t/mhvuOj/UeLlV6566GD/guowlr0hHxClI0W9m7MWYkL1F0hLo+0Aexs9HSPCtR1SXQ0TD3MMKrXZajbiQ==}
 
-  blume@2.3.1:
-    resolution: {integrity: sha512-7uZI8lXrsaoeTANfqs+6+ijHfjoCqgCCHX0F2pxtc7vDuFvE5F6bAurrSQnA+m+ydZcGgAZaRZaz0Pc0nnvR+w==}
+  blume@2.3.2:
+    resolution: {integrity: sha512-vMjheOLoGjjJ4GGiluje2ZeBEdBIY2f4xBpqpwET4rr6WGucYtZ9iSyehHGS0dzIewm4I52K+WID/AZXXsj0nQ==}
     engines: {node: '>=22.19.0'}
     hasBin: true
     peerDependencies:
@@ -6403,8 +6403,8 @@ packages:
   filelist@1.0.6:
     resolution: {integrity: sha512-5giy2PkLYY1cP39p17Ech+2xlpTRL9HLspOfEgm0L6CwBXBTgsK5ou0JtzYuepxkaQ/tvhCFIJ5uXo0OrM2DxA==}
 
-  files-sdk@3.2.2:
-    resolution: {integrity: sha512-o6h9Ibh2frRZ6/61rZMJ6nOPnZLA38YjWpGT0zAx2GNAHzYD9vf47F188FtXxJ2CHFnM6gJh6u0buBXvBI9TUg==}
+  files-sdk@3.2.3:
+    resolution: {integrity: sha512-K61WTFBc67SWRzK4yiTKmVM7EH9tRqq8sfGSupQwquzvoyH+WyLy5t2F15tTCKnnD87lHquI6dU/Hm5IVv6Z5A==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -12855,7 +12855,7 @@ snapshots:
     dependencies:
       file-uri-to-path: 1.0.0
 
-  blume@2.3.1(@aws-sdk/credential-provider-web-identity@3.973.1)(@shikijs/themes@4.6.1)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(babel-plugin-react-compiler@1.0.0)(csstype@3.2.4)(esbuild@0.28.2)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(preact@10.29.8)(prettier@3.10.3)(rollup@4.71.1)(vite@8.4.4(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(ws@8.23.3)(yaml@2.9.1):
+  blume@2.3.2(@aws-sdk/credential-provider-web-identity@3.973.1)(@shikijs/themes@4.6.1)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(babel-plugin-react-compiler@1.0.0)(csstype@3.2.4)(esbuild@0.28.2)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@22.20.8)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(preact@10.29.8)(prettier@3.10.3)(rollup@4.71.1)(vite@8.4.4(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(ws@8.23.3)(yaml@2.9.1):
     dependencies:
       '@astrojs/check': 0.9.12(prettier@3.10.3)(typescript@6.0.3)
       '@astrojs/markdown-satteri': 0.4.10
@@ -13725,7 +13725,7 @@ snapshots:
     dependencies:
       minimatch: 5.1.9
 
-  files-sdk@3.2.2(@aws-sdk/client-s3@3.1189.0)(@aws-sdk/s3-presigned-post@3.1189.0)(@aws-sdk/s3-request-presigner@3.1189.0)(@opentelemetry/api@1.10.0)(ai@7.1.15(zod@4.6.7))(astro@7.5.2(@types/node@24.19.5)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(effect@4.2.1)(h3@1.15.11)(hono@4.13.27)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7):
+  files-sdk@3.2.3(@aws-sdk/client-s3@3.1189.0)(@aws-sdk/s3-presigned-post@3.1189.0)(@aws-sdk/s3-request-presigner@3.1189.0)(@opentelemetry/api@1.10.0)(ai@7.1.15(zod@4.6.7))(astro@7.5.2(@types/node@24.19.5)(@typescript-eslint/types@8.76.0)(@upstash/redis@1.41.1)(@vercel/functions@3.13.0(@aws-sdk/credential-provider-web-identity@3.973.1)(ws@8.23.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(effect@4.2.1)(h3@1.15.11)(hono@4.13.27)(next@16.5.3(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(varlock@1.25.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7):
     dependencies:
       aws4fetch: 1.0.20
       commander: 15.1.0
